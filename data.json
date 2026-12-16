@@ -1,1 +1,165 @@
-{"atualizado_em":"15/12/2026 às 16h","clima":{"cidade":"Birigui/SP e região","dias":[{"chuva":"40%","dia":"qua 16/12","icone":"⛈️","max":28,"min":22},{"chuva":"100%","dia":"qui 17/12","icone":"⛈️","max":29,"min":22},{"chuva":"90%","dia":"sex 18/12","icone":"⛈️","max":30,"min":23},{"chuva":"70%","dia":"sáb 19/12","icone":"⛈️","max":30,"min":22},{"chuva":"60%","dia":"dom 20/12","icone":"🌦️","max":30,"min":23},{"chuva":"40%","dia":"seg 21/12","icone":"🌦️","max":34,"min":24},{"chuva":"50%","dia":"ter 22/12","icone":"🌦️","max":35,"min":25}],"fonte":"weather.com"},"cotacoes":[{"data":"11/12","fonte":"IEA-SP","nome":"Soja (SP)","preco":"R$ 148,50","unidade":"/saca","variacao":null},{"data":"14/12","fonte":"Cepea Campinas-SP","nome":"Milho (SP)","preco":"R$ 66,17","unidade":"/saca","variacao":-0.29},{"data":"safra 2026/27","fonte":"Consecana-SP","nome":"Cana ATR (SP)","preco":"R$ 0,9790","unidade":"/kg","variacao":null},{"data":"14/12","fonte":"Cepea SP","nome":"Boi gordo (SP)","preco":"R$ 394,55","unidade":"/@","variacao":-0.11},{"data":"10/12","fonte":"Agrifatto SP","nome":"Novilha gorda (SP)","preco":"R$ 390,00","unidade":"/@","variacao":0},{"data":"semana 06–12/12","fonte":"ANP S-10 média SP","nome":"Diesel (SP)","preco":"R$ 7,18","unidade":"/L","variacao":-0.55},{"data":"1ª quinzena dez/26","fonte":"MilkPoint Mercado","nome":"Leite spot (SP)","preco":"R$ 2,611","unidade":"/L","variacao":-1.21},{"data":"ago/26","fonte":"IEA-SP/CNA","nome":"Borracha natural (SP)","preco":"R$ 16,37","unidade":"/kg","variacao":null}],"cotacoes_titulo":"📊 Cotações Agro · base SP","noticias":[{"fonte":"Agrolink","tema":"Agro","titulo":"Conab projeta safra de grãos 2026/27 de 365,3 milhões de toneladas","url":"https://www.agrolink.com.br/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27--segundo-a-conab_522373.html"},{"fonte":"Contábeis","tema":"Governo e impostos","titulo":"Salário mínimo de 2027 será de R$ 1.743","url":"https://www.contabeis.com.br/noticias/81757/salario-minimo-2027-sera-de-r-1-743"},{"fonte":"Gazeta do Paraná","tema":"Exportações","titulo":"Exportações do agronegócio batem recorde em novembro e atingem US$ 15,4 bilhões","url":"https://gazetadoparana.com.br/agro/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-atingem-us-154-bilhoes"},{"fonte":"Canal Rural","tema":"Trabalhista","titulo":"Fim da escala 6x1 pode elevar em quase 10% o custo por hora na agropecuária","url":"https://www.canalrural.com.br/agricultura/fim-da-escala-6x1-pode-elevar-em-quase-10-o-custo-por-hora-na-agropecuaria/"},{"fonte":"MilkPoint","tema":"Leite","titulo":"Leite spot sob pressão e estabilidade no GDT nesta quinzena","url":"https://www.milkpoint.com.br/noticias-e-mercado/panorama-mercado/mercado-lacteo-nesta-quinzena-leite-spot-sob-pressao-e-estabilidade-no-gdt-243229/"},{"fonte":"gov.br","tema":"Seringueira","titulo":"Governo federal institui Política Nacional de Fomento da Borracha Natural","url":"https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-federal-institui-politica-nacional-de-fomento-da-borracha-natural-brasileira"}],"temas":["Soja","Milho","Cana","Boi gordo","Novilha gorda","Diesel","Leite","Borracha natural","Reforma tributária","Exportações","Economia rural","Regional noroeste paulista"]}
+{
+  "atualizado_em": "16/12/2026 às 8h",
+  "clima": {
+    "cidade": "Birigui/SP e região",
+    "fonte": "weather.com",
+    "dias": [
+      {
+        "dia": "qua 16/12",
+        "icone": "🌦️",
+        "min": 22,
+        "max": 29,
+        "chuva": "60%"
+      },
+      {
+        "dia": "qui 17/12",
+        "icone": "⛈️",
+        "min": 23,
+        "max": 31,
+        "chuva": "50%"
+      },
+      {
+        "dia": "sex 18/12",
+        "icone": "⛈️",
+        "min": 23,
+        "max": 31,
+        "chuva": "70%"
+      },
+      {
+        "dia": "sáb 19/12",
+        "icone": "⛈️",
+        "min": 22,
+        "max": 30,
+        "chuva": "70%"
+      },
+      {
+        "dia": "dom 20/12",
+        "icone": "⛈️",
+        "min": 23,
+        "max": 32,
+        "chuva": "70%"
+      },
+      {
+        "dia": "seg 21/12",
+        "icone": "🌤️",
+        "min": 25,
+        "max": 34,
+        "chuva": "20%"
+      },
+      {
+        "dia": "ter 22/12",
+        "icone": "⛈️",
+        "min": 25,
+        "max": 36,
+        "chuva": "50%"
+      }
+    ]
+  },
+  "cotacoes": [
+    {
+      "nome": "Soja (SP)",
+      "preco": "R$ 148,67",
+      "unidade": "/saca",
+      "variacao": 0.11,
+      "data": "15/12",
+      "fonte": "IEA-SP"
+    },
+    {
+      "nome": "Milho (SP)",
+      "preco": "R$ 66,08",
+      "unidade": "/saca",
+      "variacao": -0.14,
+      "data": "15/12",
+      "fonte": "Cepea Campinas-SP"
+    },
+    {
+      "nome": "Cana ATR (SP)",
+      "preco": "R$ 0,9790",
+      "unidade": "/kg",
+      "variacao": null,
+      "data": "safra 2026/27",
+      "fonte": "Consecana-SP"
+    },
+    {
+      "nome": "Boi gordo (SP)",
+      "preco": "R$ 394,50",
+      "unidade": "/@",
+      "variacao": -0.01,
+      "data": "15/12",
+      "fonte": "Cepea SP"
+    },
+    {
+      "nome": "Novilha gorda (SP)",
+      "preco": "R$ 390,00",
+      "unidade": "/@",
+      "variacao": 0,
+      "data": "10/12",
+      "fonte": "Agrifatto SP"
+    },
+    {
+      "nome": "Diesel (SP)",
+      "preco": "R$ 7,18",
+      "unidade": "/L",
+      "variacao": -0.55,
+      "data": "semana 06–12/12",
+      "fonte": "ANP S-10 média SP"
+    },
+    {
+      "nome": "Leite spot (SP)",
+      "preco": "R$ 2,611",
+      "unidade": "/L",
+      "variacao": -1.21,
+      "data": "1ª quinzena dez/26",
+      "fonte": "MilkPoint Mercado"
+    },
+    {
+      "nome": "Borracha natural (SP)",
+      "preco": "R$ 18,00",
+      "unidade": "/kg",
+      "variacao": 9.96,
+      "data": "set/26",
+      "fonte": "IEA-SP/CNA"
+    }
+  ],
+  "cotacoes_titulo": "📊 Cotações Agro · base SP",
+  "noticias": [
+    {
+      "tema": "Cana",
+      "titulo": "Estoques reduzidos de açúcar cristal de melhor qualidade sustentam preços",
+      "fonte": "CompreRural",
+      "url": "https://www.comprerural.com/estoques-reduzidos-de-acucar-cristal-de-melhor-qualidade-sustentam-precos/"
+    },
+    {
+      "tema": "Soja",
+      "titulo": "Soja perde até 15 pts em Chicago com tombo do óleo; no BR, fretes disparam e colheita começa em MT",
+      "fonte": "Notícias Agrícolas",
+      "url": "https://www.noticiasagricolas.com.br/noticias/soja/433112-soja-perde-ate-15-pts-em-chicago-com-tombo-do-oleo-no-br-fretes-disparam-e-colheita-comeca-em-mt.html"
+    },
+    {
+      "tema": "Pecuária",
+      "titulo": "Bezerro bate recorde de R$ 3.694,65 após 13 semanas de alta",
+      "fonte": "CompreRural",
+      "url": "https://www.comprerural.com/preco-do-bezerro-recorde-ms-dezembro-2026/"
+    },
+    {
+      "tema": "Regional",
+      "titulo": "Região de Araçatuba registra superávit de US$ 759,2 milhões na balança comercial",
+      "fonte": "Aciara",
+      "url": "https://aciara.com.br/regiao-de-aracatuba-registra-superavit-de-us-759-2-milhoes-na-balanca-comercial/"
+    }
+  ],
+  "temas": [
+    "Soja",
+    "Milho",
+    "Cana",
+    "Boi gordo",
+    "Novilha gorda",
+    "Diesel",
+    "Leite",
+    "Borracha natural",
+    "Reforma tributária",
+    "Exportações",
+    "Economia rural",
+    "Regional noroeste paulista"
+  ]
+}
