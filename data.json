@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "16/12/2026 às 8h",
+  "atualizado_em": "16/12/2026 às 16h",
   "clima": {
     "cidade": "Birigui/SP e região",
     "fonte": "weather.com",
@@ -146,6 +146,30 @@
       "titulo": "Região de Araçatuba registra superávit de US$ 759,2 milhões na balança comercial",
       "fonte": "Aciara",
       "url": "https://aciara.com.br/regiao-de-aracatuba-registra-superavit-de-us-759-2-milhoes-na-balanca-comercial/"
+    },
+    {
+      "tema": "Exportações",
+      "titulo": "China habilita mais sete frigoríficos brasileiros para exportar carnes",
+      "fonte": "Agriconline",
+      "url": "https://noticias.agriconline.com.br/pecuaria/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-de-carnes"
+    },
+    {
+      "tema": "Economia rural",
+      "titulo": "Custos altos e pouco crédito fecham 2026 no aperto e acendem alerta para 2027 no agro de Goiás",
+      "fonte": "Sistema Faeg/Senar",
+      "url": "https://sistemafaeg.com.br/noticias/coletiva-sistema-faeg-senar-custo-altos-e-pouco-credito-fecham-2026-no-aperto-e-acendem-alerta-para-2027-no-agro-de-goias"
+    },
+    {
+      "tema": "Economia Brasil",
+      "titulo": "Dólar recua 0,31% nesta quarta e a PTAX fecha a R$ 5,7691",
+      "fonte": "Ritmo Econômico",
+      "url": "https://ritmoeconomico.com.br/economia/dolar-hoje-2026-12-16"
+    },
+    {
+      "tema": "Governo e impostos",
+      "titulo": "Orçamento 2027: vota quinta (17) e o mínimo de R$ 1.743",
+      "fonte": "Ulti",
+      "url": "https://ulti.com.br/noticias/orcamento-2027-votacao-salario-minimo-2026/"
     }
   ],
   "temas": [
