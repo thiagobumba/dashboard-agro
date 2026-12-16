@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1b4332"/>
+  <rect y="470" width="1200" height="160" fill="#2d6a4f"/>
+  <text x="80" y="210" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="bold" fill="#ffffff">Dashboard Agro</text>
+  <text x="80" y="310" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#d8f3dc">Agro-Fin Notícias</text>
+  <text x="80" y="400" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#b7e4c7">Cotações base SP · clima · notícias do dia</text>
+  <text x="80" y="565" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#ffffff">Soja · Milho · Cana · Boi · Novilha · Diesel · Leite · Borracha</text>
+</svg>
