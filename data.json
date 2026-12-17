@@ -1,48 +1,41 @@
 {
-  "atualizado_em": "16/12/2026 às 16h",
+  "atualizado_em": "17/12/2026 às 8h",
   "clima": {
     "cidade": "Birigui/SP e região",
     "fonte": "weather.com",
     "dias": [
       {
-        "dia": "qua 16/12",
-        "icone": "🌦️",
-        "min": 22,
-        "max": 29,
-        "chuva": "60%"
-      },
-      {
         "dia": "qui 17/12",
-        "icone": "⛈️",
-        "min": 23,
-        "max": 31,
-        "chuva": "50%"
-      },
-      {
-        "dia": "sex 18/12",
-        "icone": "⛈️",
-        "min": 23,
-        "max": 31,
-        "chuva": "70%"
-      },
-      {
-        "dia": "sáb 19/12",
         "icone": "⛈️",
         "min": 22,
         "max": 30,
         "chuva": "70%"
       },
       {
+        "dia": "sex 18/12",
+        "icone": "⛈️",
+        "min": 23,
+        "max": 30,
+        "chuva": "60%"
+      },
+      {
+        "dia": "sáb 19/12",
+        "icone": "⛈️",
+        "min": 22,
+        "max": 31,
+        "chuva": "60%"
+      },
+      {
         "dia": "dom 20/12",
         "icone": "⛈️",
         "min": 23,
         "max": 32,
-        "chuva": "70%"
+        "chuva": "50%"
       },
       {
         "dia": "seg 21/12",
         "icone": "🌤️",
-        "min": 25,
+        "min": 24,
         "max": 34,
         "chuva": "20%"
       },
@@ -52,24 +45,31 @@
         "min": 25,
         "max": 36,
         "chuva": "50%"
+      },
+      {
+        "dia": "qua 23/12",
+        "icone": "⛈️",
+        "min": 25,
+        "max": 37,
+        "chuva": "40%"
       }
     ]
   },
   "cotacoes": [
     {
       "nome": "Soja (SP)",
-      "preco": "R$ 148,67",
+      "preco": "R$ 140,67",
       "unidade": "/saca",
-      "variacao": 0.11,
-      "data": "15/12",
+      "variacao": -5.38,
+      "data": "16/12",
       "fonte": "IEA-SP"
     },
     {
       "nome": "Milho (SP)",
-      "preco": "R$ 66,08",
+      "preco": "R$ 65,92",
       "unidade": "/saca",
-      "variacao": -0.14,
-      "data": "15/12",
+      "variacao": -0.24,
+      "data": "16/12",
       "fonte": "Cepea Campinas-SP"
     },
     {
@@ -82,10 +82,10 @@
     },
     {
       "nome": "Boi gordo (SP)",
-      "preco": "R$ 394,50",
+      "preco": "R$ 394,30",
       "unidade": "/@",
-      "variacao": -0.01,
-      "data": "15/12",
+      "variacao": -0.05,
+      "data": "16/12",
       "fonte": "Cepea SP"
     },
     {
@@ -125,51 +125,27 @@
   "noticias": [
     {
       "tema": "Cana",
-      "titulo": "Estoques reduzidos de açúcar cristal de melhor qualidade sustentam preços",
-      "fonte": "CompreRural",
-      "url": "https://www.comprerural.com/estoques-reduzidos-de-acucar-cristal-de-melhor-qualidade-sustentam-precos/"
+      "titulo": "São Martinho encerra safra 2026/27 com moagem abaixo do esperado",
+      "fonte": "Brasilagro",
+      "url": "https://www.brasilagro.com.br/conteudo/sao-martinho-encerra-safra-202627-com-moagem-abaixo-do-esperado.html"
     },
     {
       "tema": "Soja",
-      "titulo": "Soja perde até 15 pts em Chicago com tombo do óleo; no BR, fretes disparam e colheita começa em MT",
-      "fonte": "Notícias Agrícolas",
-      "url": "https://www.noticiasagricolas.com.br/noticias/soja/433112-soja-perde-ate-15-pts-em-chicago-com-tombo-do-oleo-no-br-fretes-disparam-e-colheita-comeca-em-mt.html"
+      "titulo": "Soja perde força em Chicago e fecha com oscilações moderadas",
+      "fonte": "Agrolink",
+      "url": "https://www.agrolink.com.br/noticias/soja-perde-forca-em-chicago-e-fecha-com-oscilacoes-moderadas_522505.html"
     },
     {
       "tema": "Pecuária",
-      "titulo": "Bezerro bate recorde de R$ 3.694,65 após 13 semanas de alta",
+      "titulo": "Boi gordo reage em três estados e arroba volta a subir; veja as cotações por região",
       "fonte": "CompreRural",
-      "url": "https://www.comprerural.com/preco-do-bezerro-recorde-ms-dezembro-2026/"
+      "url": "https://www.comprerural.com/boi-gordo-reage-em-tres-estados-e-arroba-volta-a-subir-veja-as-cotacoes-por-regiao/"
     },
     {
       "tema": "Regional",
-      "titulo": "Região de Araçatuba registra superávit de US$ 759,2 milhões na balança comercial",
-      "fonte": "Aciara",
-      "url": "https://aciara.com.br/regiao-de-aracatuba-registra-superavit-de-us-759-2-milhoes-na-balanca-comercial/"
-    },
-    {
-      "tema": "Exportações",
-      "titulo": "China habilita mais sete frigoríficos brasileiros para exportar carnes",
-      "fonte": "Agriconline",
-      "url": "https://noticias.agriconline.com.br/pecuaria/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao-de-carnes"
-    },
-    {
-      "tema": "Economia rural",
-      "titulo": "Custos altos e pouco crédito fecham 2026 no aperto e acendem alerta para 2027 no agro de Goiás",
-      "fonte": "Sistema Faeg/Senar",
-      "url": "https://sistemafaeg.com.br/noticias/coletiva-sistema-faeg-senar-custo-altos-e-pouco-credito-fecham-2026-no-aperto-e-acendem-alerta-para-2027-no-agro-de-goias"
-    },
-    {
-      "tema": "Economia Brasil",
-      "titulo": "Dólar recua 0,31% nesta quarta e a PTAX fecha a R$ 5,7691",
-      "fonte": "Ritmo Econômico",
-      "url": "https://ritmoeconomico.com.br/economia/dolar-hoje-2026-12-16"
-    },
-    {
-      "tema": "Governo e impostos",
-      "titulo": "Orçamento 2027: vota quinta (17) e o mínimo de R$ 1.743",
-      "fonte": "Ulti",
-      "url": "https://ulti.com.br/noticias/orcamento-2027-votacao-salario-minimo-2026/"
+      "titulo": "Audiência pública debate agricultura urbana e periurbana em Araçatuba nesta quarta-feira",
+      "fonte": "AWTV News",
+      "url": "https://awtvnews.com.br/noticia/287240/audiencia-publica-debate-agricultura-urbana-e-periurbana-em-aracatuba-nesta-quarta-feira"
     }
   ],
   "temas": [
