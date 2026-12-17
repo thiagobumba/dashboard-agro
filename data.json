@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "17/12/2026 às 8h",
+  "atualizado_em": "17/12/2026 às 16h",
   "clima": {
     "cidade": "Birigui/SP e região",
     "fonte": "weather.com",
@@ -58,10 +58,10 @@
   "cotacoes": [
     {
       "nome": "Soja (SP)",
-      "preco": "R$ 140,67",
+      "preco": "R$ 148,00",
       "unidade": "/saca",
-      "variacao": -5.38,
-      "data": "16/12",
+      "variacao": 5.21,
+      "data": "17/12",
       "fonte": "IEA-SP"
     },
     {
@@ -146,6 +146,30 @@
       "titulo": "Audiência pública debate agricultura urbana e periurbana em Araçatuba nesta quarta-feira",
       "fonte": "AWTV News",
       "url": "https://awtvnews.com.br/noticia/287240/audiencia-publica-debate-agricultura-urbana-e-periurbana-em-aracatuba-nesta-quarta-feira"
+    },
+    {
+      "tema": "Exportações",
+      "titulo": "Proteínas avançam na balança comercial de dezembro",
+      "fonte": "Feed&Food",
+      "url": "https://feedfood.com.br/carnes-bovina-e-de-frango-avancam-nas-exportacoes-em-dezembro/"
+    },
+    {
+      "tema": "Economia rural",
+      "titulo": "Oferta alta derruba preços do suíno em dezembro, mesmo com a demanda de fim de ano",
+      "fonte": "Agrimídia/Cepea",
+      "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/17/oferta-alta-derruba-precos-do-suino-em-dezembro-mesmo-com-a-demanda-de-fim-de-ano/"
+    },
+    {
+      "tema": "Economia Brasil",
+      "titulo": "Ibovespa avança mais de 1% e dólar cai com apetite por risco no mundo",
+      "fonte": "Times Brasil/CNBC",
+      "url": "https://timesbrasil.com.br/investimentos/acoes/ibovespa-dolar-apetite-por-risco-17-dezembro/"
+    },
+    {
+      "tema": "Governo e impostos",
+      "titulo": "FPA pede mais prazo para aplicação de novas regras do crédito rural",
+      "fonte": "Acrissul/Agência FPA",
+      "url": "https://www.acrissul.com.br/2026/12/17/fpa-pede-mais-prazo-para-aplicacao-de-novas-regras-do-credito-rural.html"
     }
   ],
   "temas": [
