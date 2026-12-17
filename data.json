@@ -1,189 +1,267 @@
 {
-  "atualizado_em": "17/12/2026 às 16h",
-  "clima": {
-    "cidade": "Birigui/SP e região",
-    "fonte": "weather.com",
-    "dias": [
-      {
-        "dia": "qui 17/12",
-        "icone": "⛈️",
-        "min": 22,
-        "max": 30,
-        "chuva": "70%"
-      },
-      {
-        "dia": "sex 18/12",
-        "icone": "⛈️",
-        "min": 23,
-        "max": 30,
-        "chuva": "60%"
-      },
-      {
-        "dia": "sáb 19/12",
-        "icone": "⛈️",
-        "min": 22,
-        "max": 31,
-        "chuva": "60%"
-      },
-      {
-        "dia": "dom 20/12",
-        "icone": "⛈️",
-        "min": 23,
-        "max": 32,
-        "chuva": "50%"
-      },
-      {
-        "dia": "seg 21/12",
-        "icone": "🌤️",
-        "min": 24,
-        "max": 34,
-        "chuva": "20%"
-      },
-      {
-        "dia": "ter 22/12",
-        "icone": "⛈️",
-        "min": 25,
-        "max": 36,
-        "chuva": "50%"
-      },
-      {
-        "dia": "qua 23/12",
-        "icone": "⛈️",
-        "min": 25,
-        "max": 37,
-        "chuva": "40%"
-      }
-    ]
-  },
-  "cotacoes": [
-    {
-      "nome": "Soja (SP)",
-      "preco": "R$ 148,00",
-      "unidade": "/saca",
-      "variacao": 5.21,
-      "data": "17/12",
-      "fonte": "IEA-SP"
-    },
-    {
-      "nome": "Milho (SP)",
-      "preco": "R$ 65,92",
-      "unidade": "/saca",
-      "variacao": -0.24,
-      "data": "16/12",
-      "fonte": "Cepea Campinas-SP"
-    },
-    {
-      "nome": "Cana ATR (SP)",
-      "preco": "R$ 0,9790",
-      "unidade": "/kg",
-      "variacao": null,
-      "data": "safra 2026/27",
-      "fonte": "Consecana-SP"
-    },
-    {
-      "nome": "Boi gordo (SP)",
-      "preco": "R$ 394,30",
-      "unidade": "/@",
-      "variacao": -0.05,
-      "data": "16/12",
-      "fonte": "Cepea SP"
-    },
-    {
-      "nome": "Novilha gorda (SP)",
-      "preco": "R$ 390,00",
-      "unidade": "/@",
-      "variacao": 0,
-      "data": "10/12",
-      "fonte": "Agrifatto SP"
-    },
-    {
-      "nome": "Diesel (SP)",
-      "preco": "R$ 7,18",
-      "unidade": "/L",
-      "variacao": -0.55,
-      "data": "semana 06–12/12",
-      "fonte": "ANP S-10 média SP"
-    },
-    {
-      "nome": "Leite spot (SP)",
-      "preco": "R$ 2,611",
-      "unidade": "/L",
-      "variacao": -1.21,
-      "data": "1ª quinzena dez/26",
-      "fonte": "MilkPoint Mercado"
-    },
-    {
-      "nome": "Borracha natural (SP)",
-      "preco": "R$ 18,00",
-      "unidade": "/kg",
-      "variacao": 9.96,
-      "data": "set/26",
-      "fonte": "IEA-SP/CNA"
-    }
-  ],
-  "cotacoes_titulo": "📊 Cotações Agro · base SP",
-  "noticias": [
-    {
-      "tema": "Cana",
-      "titulo": "São Martinho encerra safra 2026/27 com moagem abaixo do esperado",
-      "fonte": "Brasilagro",
-      "url": "https://www.brasilagro.com.br/conteudo/sao-martinho-encerra-safra-202627-com-moagem-abaixo-do-esperado.html"
-    },
-    {
-      "tema": "Soja",
-      "titulo": "Soja perde força em Chicago e fecha com oscilações moderadas",
-      "fonte": "Agrolink",
-      "url": "https://www.agrolink.com.br/noticias/soja-perde-forca-em-chicago-e-fecha-com-oscilacoes-moderadas_522505.html"
-    },
-    {
-      "tema": "Pecuária",
-      "titulo": "Boi gordo reage em três estados e arroba volta a subir; veja as cotações por região",
-      "fonte": "CompreRural",
-      "url": "https://www.comprerural.com/boi-gordo-reage-em-tres-estados-e-arroba-volta-a-subir-veja-as-cotacoes-por-regiao/"
-    },
-    {
-      "tema": "Regional",
-      "titulo": "Audiência pública debate agricultura urbana e periurbana em Araçatuba nesta quarta-feira",
-      "fonte": "AWTV News",
-      "url": "https://awtvnews.com.br/noticia/287240/audiencia-publica-debate-agricultura-urbana-e-periurbana-em-aracatuba-nesta-quarta-feira"
-    },
-    {
-      "tema": "Exportações",
-      "titulo": "Proteínas avançam na balança comercial de dezembro",
-      "fonte": "Feed&Food",
-      "url": "https://feedfood.com.br/carnes-bovina-e-de-frango-avancam-nas-exportacoes-em-dezembro/"
-    },
-    {
-      "tema": "Economia rural",
-      "titulo": "Oferta alta derruba preços do suíno em dezembro, mesmo com a demanda de fim de ano",
-      "fonte": "Agrimídia/Cepea",
-      "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/17/oferta-alta-derruba-precos-do-suino-em-dezembro-mesmo-com-a-demanda-de-fim-de-ano/"
-    },
-    {
-      "tema": "Economia Brasil",
-      "titulo": "Ibovespa avança mais de 1% e dólar cai com apetite por risco no mundo",
-      "fonte": "Times Brasil/CNBC",
-      "url": "https://timesbrasil.com.br/investimentos/acoes/ibovespa-dolar-apetite-por-risco-17-dezembro/"
-    },
-    {
-      "tema": "Governo e impostos",
-      "titulo": "FPA pede mais prazo para aplicação de novas regras do crédito rural",
-      "fonte": "Acrissul/Agência FPA",
-      "url": "https://www.acrissul.com.br/2026/12/17/fpa-pede-mais-prazo-para-aplicacao-de-novas-regras-do-credito-rural.html"
-    }
-  ],
-  "temas": [
-    "Soja",
-    "Milho",
-    "Cana",
-    "Boi gordo",
-    "Novilha gorda",
-    "Diesel",
-    "Leite",
-    "Borracha natural",
-    "Reforma tributária",
-    "Exportações",
-    "Economia rural",
-    "Regional noroeste paulista"
+ "atualizado_em": "17/12/2026 às 20h",
+ "clima": {
+  "cidade": "Birigui/SP e região",
+  "fonte": "weather.com",
+  "dias": [
+   {
+    "dia": "qui 17/12",
+    "icone": "⛈️",
+    "min": 22,
+    "max": 30,
+    "chuva": "70%"
+   },
+   {
+    "dia": "sex 18/12",
+    "icone": "⛈️",
+    "min": 23,
+    "max": 30,
+    "chuva": "60%"
+   },
+   {
+    "dia": "sáb 19/12",
+    "icone": "⛈️",
+    "min": 22,
+    "max": 31,
+    "chuva": "60%"
+   },
+   {
+    "dia": "dom 20/12",
+    "icone": "⛈️",
+    "min": 23,
+    "max": 32,
+    "chuva": "50%"
+   },
+   {
+    "dia": "seg 21/12",
+    "icone": "🌤️",
+    "min": 24,
+    "max": 34,
+    "chuva": "20%"
+   },
+   {
+    "dia": "ter 22/12",
+    "icone": "⛈️",
+    "min": 25,
+    "max": 36,
+    "chuva": "50%"
+   },
+   {
+    "dia": "qua 23/12",
+    "icone": "⛈️",
+    "min": 25,
+    "max": 37,
+    "chuva": "40%"
+   }
   ]
+ },
+ "cotacoes": [
+  {
+   "nome": "Soja (SP)",
+   "preco": "R$ 148,00",
+   "unidade": "/saca",
+   "variacao": 5.21,
+   "data": "17/12",
+   "fonte": "IEA-SP"
+  },
+  {
+   "nome": "Milho (SP)",
+   "preco": "R$ 65,92",
+   "unidade": "/saca",
+   "variacao": -0.24,
+   "data": "16/12",
+   "fonte": "Cepea Campinas-SP"
+  },
+  {
+   "nome": "Cana ATR (SP)",
+   "preco": "R$ 0,9790",
+   "unidade": "/kg",
+   "variacao": null,
+   "data": "safra 2026/27",
+   "fonte": "Consecana-SP"
+  },
+  {
+   "nome": "Boi gordo (SP)",
+   "preco": "R$ 394,30",
+   "unidade": "/@",
+   "variacao": -0.05,
+   "data": "16/12",
+   "fonte": "Cepea SP"
+  },
+  {
+   "nome": "Novilha gorda (SP)",
+   "preco": "R$ 390,00",
+   "unidade": "/@",
+   "variacao": 0,
+   "data": "10/12",
+   "fonte": "Agrifatto SP"
+  },
+  {
+   "nome": "Diesel (SP)",
+   "preco": "R$ 7,18",
+   "unidade": "/L",
+   "variacao": -0.55,
+   "data": "semana 06–12/12",
+   "fonte": "ANP S-10 média SP"
+  },
+  {
+   "nome": "Leite spot (SP)",
+   "preco": "R$ 2,611",
+   "unidade": "/L",
+   "variacao": -1.21,
+   "data": "1ª quinzena dez/26",
+   "fonte": "MilkPoint Mercado"
+  },
+  {
+   "nome": "Borracha natural (SP)",
+   "preco": "R$ 18,00",
+   "unidade": "/kg",
+   "variacao": 9.96,
+   "data": "set/26",
+   "fonte": "IEA-SP/CNA"
+  }
+ ],
+ "cotacoes_titulo": "📊 Cotações Agro · base SP",
+ "noticias": [
+  {
+   "tema": "Cana",
+   "titulo": "São Martinho encerra safra 2026/27 com moagem abaixo do esperado",
+   "fonte": "Brasilagro",
+   "url": "https://www.brasilagro.com.br/conteudo/sao-martinho-encerra-safra-202627-com-moagem-abaixo-do-esperado.html"
+  },
+  {
+   "tema": "Soja",
+   "titulo": "Soja perde força em Chicago e fecha com oscilações moderadas",
+   "fonte": "Agrolink",
+   "url": "https://www.agrolink.com.br/noticias/soja-perde-forca-em-chicago-e-fecha-com-oscilacoes-moderadas_522505.html"
+  },
+  {
+   "tema": "Pecuária",
+   "titulo": "Boi gordo reage em três estados e arroba volta a subir; veja as cotações por região",
+   "fonte": "CompreRural",
+   "url": "https://www.comprerural.com/boi-gordo-reage-em-tres-estados-e-arroba-volta-a-subir-veja-as-cotacoes-por-regiao/"
+  },
+  {
+   "tema": "Regional",
+   "titulo": "Audiência pública debate agricultura urbana e periurbana em Araçatuba nesta quarta-feira",
+   "fonte": "AWTV News",
+   "url": "https://awtvnews.com.br/noticia/287240/audiencia-publica-debate-agricultura-urbana-e-periurbana-em-aracatuba-nesta-quarta-feira"
+  },
+  {
+   "tema": "Governo e impostos",
+   "titulo": "Senado aprova projeto que adia cobrança de IBS e CBS sobre produtos agropecuários",
+   "fonte": "SBA",
+   "url": "https://n.sba1.com/noticias/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios"
+  },
+  {
+   "tema": "Leite",
+   "titulo": "Projeto que reserva termos como ‘leite’ e ‘iogurte’ a produtos lácteos avança no Congresso",
+   "fonte": "Agência FPA",
+   "url": "https://agencia.fpagropecuaria.org.br/2026/12/17/projeto-que-reserva-termos-como-leite-e-iogurte-a-produtos-lacteos-avanca-no-congresso/"
+  },
+  {
+   "tema": "Seringueira",
+   "titulo": "Ministro André de Paula e Câmara Setorial debatem próximos passos da Política Nacional de Fomento da Borracha Natural",
+   "fonte": "gov.br",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-camara-setorial-debatem-proximos-passos-da-politica-nacional-de-fomento-da-borracha-natural"
+  },
+  {
+   "tema": "Juros e crédito",
+   "titulo": "BC corta projeção de alta do PIB em 2027 de 1,4% para 0,7% e vê cenário pior para inflação",
+   "fonte": "Notícias Agrícolas/Reuters",
+   "url": "https://www.noticiasagricolas.com.br/noticias/politica-economia/433211-bc-corta-projecao-de-alta-do-pib-em-2027-de-14-para-07-e-ve-cenario-pior-para-inflacao.html"
+  },
+  {
+   "tema": "Governo e orçamento",
+   "titulo": "Congresso pode votar LDO de 2027 nesta quinta (17)",
+   "fonte": "Times Brasil/CNBC",
+   "url": "https://timesbrasil.com.br/brasil/congresso-deve-votar-nesta-quinta-ldo-de-2027-com-meta-de-superavit-de-r-732-bilhoes/"
+  },
+  {
+   "tema": "Crédito rural",
+   "titulo": "Plano Safra supera R$ 1,8 trilhão, mas crédito contratado cai",
+   "fonte": "Agriconline/Mapa",
+   "url": "https://noticias.agriconline.com.br/agricultura/plano-safra-supera-r-18-trilhao-mas-credito-contratado-cai"
+  },
+  {
+   "tema": "Mercado",
+   "titulo": "Milho amplia baixas na B3 com dólar recuando quase 1% e Chicago perto da estabilidade",
+   "fonte": "Notícias Agrícolas",
+   "url": "https://www.noticiasagricolas.com.br/noticias/milho/433229-milho-amplia-baixas-na-b-3-com-dolar-recuando-quase-1-e-chicago-perto-da-estabilidade.html"
+  },
+  {
+   "tema": "Mercado",
+   "titulo": "Deral estima aumento de 2% na 2ª safra de milho do Paraná; reduz previsão para a soja",
+   "fonte": "Reuters",
+   "url": "https://www.reuters.com/pt/agricultura/X3XISBRNNRNCHIVG4OLQER7BWA-2026-12-17/"
+  },
+  {
+   "tema": "Exportações",
+   "titulo": "Proteínas avançam na balança comercial de dezembro",
+   "fonte": "Feed&Food",
+   "url": "https://feedfood.com.br/carnes-bovina-e-de-frango-avancam-nas-exportacoes-em-dezembro/"
+  },
+  {
+   "tema": "Economia rural",
+   "titulo": "Oferta alta derruba preços do suíno em dezembro, mesmo com a demanda de fim de ano",
+   "fonte": "Agrimídia/Cepea",
+   "url": "https://agrimidia.com.br/suinocultura-industrial/2026/12/17/oferta-alta-derruba-precos-do-suino-em-dezembro-mesmo-com-a-demanda-de-fim-de-ano/"
+  },
+  {
+   "tema": "Economia Brasil",
+   "titulo": "Ibovespa avança mais de 1% e dólar cai em dia que os investidores mostram alto apetite por risco em todo o mundo",
+   "fonte": "Times Brasil/CNBC",
+   "url": "https://timesbrasil.com.br/investimentos/acoes/ibovespa-dolar-apetite-por-risco-17-dezembro/"
+  },
+  {
+   "tema": "Governo e impostos",
+   "titulo": "FPA pede mais prazo para aplicação de novas regras do crédito rural",
+   "fonte": "Acrissul/Agência FPA",
+   "url": "https://www.acrissul.com.br/2026/12/17/fpa-pede-mais-prazo-para-aplicacao-de-novas-regras-do-credito-rural.html"
+  },
+  {
+   "tema": "Governo e impostos",
+   "titulo": "STF julga decisão que negou adiamento da reforma tributária",
+   "fonte": "ConJur",
+   "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/"
+  },
+  {
+   "tema": "Mercado",
+   "titulo": "Trigo e milho sobem; soja avança com dólar mais fraco e petróleo em disparada",
+   "fonte": "Reuters",
+   "url": "https://www.reuters.com/es/economia/SGBV2D3DLJNJFDOHU2JE5H7FSI-2026-12-17/"
+  },
+  {
+   "tema": "Tarifas comerciais",
+   "titulo": "Tarifaço: OMC abre painel para julgar sobretaxas dos EUA sobre produtos brasileiros",
+   "fonte": "Times Brasil/CNBC",
+   "url": "https://timesbrasil.com.br/mundo/tarifas-trump/tarifaco-omc-abre-painel-para-julgar-sobretaxas-dos-eua-sobre-produtos-brasileiros/"
+  },
+  {
+   "tema": "Noite",
+   "titulo": "Café fecha em alta nas bolsas de Nova York e Londres nesta quinta-feira",
+   "fonte": "Agrolink",
+   "url": "https://www.agrolink.com.br/noticias/cafe-fecha-em-alta-nas-bolsas-de-nova-york-e-londres-nesta-quinta-feira_522563.html"
+  },
+  {
+   "tema": "Noite",
+   "titulo": "Governo adia decisão sobre tarifa zero para óleo de dendê importado",
+   "fonte": "Agrolink",
+   "url": "https://www.agrolink.com.br/noticias/governo-adia-decisao-sobre-tarifa-zero-para-oleo-de-dende-importado_522534.html"
+  }
+ ],
+ "temas": [
+  "Soja",
+  "Milho",
+  "Cana",
+  "Boi gordo",
+  "Novilha gorda",
+  "Diesel",
+  "Leite",
+  "Borracha natural",
+  "Reforma tributária",
+  "Exportações",
+  "Economia rural",
+  "Regional noroeste paulista"
+ ]
 }
