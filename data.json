@@ -1,75 +1,75 @@
 {
- "atualizado_em": "18/12/2026 às 8h",
+ "atualizado_em": "21/12/2026 às 12h",
  "clima": {
   "cidade": "Birigui/SP e região",
   "fonte": "weather.com",
   "dias": [
    {
-    "dia": "sex 18/12",
-    "icone": "⛈️",
-    "min": 23,
-    "max": 30,
-    "chuva": "90%"
-   },
-   {
-    "dia": "sáb 19/12",
-    "icone": "⛈️",
-    "min": 22,
-    "max": 32,
-    "chuva": "50%"
-   },
-   {
-    "dia": "dom 20/12",
-    "icone": "⛅",
-    "min": 23,
-    "max": 33,
-    "chuva": "50%"
-   },
-   {
     "dia": "seg 21/12",
-    "icone": "🌤️",
-    "min": 25,
-    "max": 35,
-    "chuva": "20%"
+    "icone": "⛅",
+    "min": 24,
+    "max": 34,
+    "chuva": "0%"
    },
    {
     "dia": "ter 22/12",
-    "icone": "⛈️",
-    "min": 25,
-    "max": 37,
-    "chuva": "60%"
+    "icone": "⛅",
+    "min": 24,
+    "max": 36,
+    "chuva": "10%"
    },
    {
     "dia": "qua 23/12",
     "icone": "🌤️",
-    "min": 26,
+    "min": 25,
     "max": 38,
     "chuva": "20%"
    },
    {
     "dia": "qui 24/12",
+    "icone": "⛅",
+    "min": 25,
+    "max": 39,
+    "chuva": "20%"
+   },
+   {
+    "dia": "sex 25/12",
     "icone": "⛈️",
-    "min": 26,
+    "min": 25,
     "max": 38,
-    "chuva": "40%"
+    "chuva": "50%"
+   },
+   {
+    "dia": "sáb 26/12",
+    "icone": "⛈️",
+    "min": 24,
+    "max": 36,
+    "chuva": "60%"
+   },
+   {
+    "dia": "dom 27/12",
+    "icone": "⛈️",
+    "min": 24,
+    "max": 36,
+    "chuva": "50%"
    }
   ]
  },
  "cotacoes": [
   {
    "nome": "Soja (SP)",
-   "preco": "R$ 148,00",
+   "preco": "R$ 148,50",
    "unidade": "/saca",
-   "variacao": 5.21,
-   "data": "17/12",
+   "variacao": 0.34,
+   "data": "18/12",
    "fonte": "IEA-SP"
   },
   {
    "nome": "Milho (SP)",
-   "preco": "R$ 65,93",
+   "preco": "R$ 65,73",
    "unidade": "/saca",
-   "variacao": 0.02,
-   "data": "17/12",
+   "variacao": -0.3,
+   "data": "18/12",
    "fonte": "Cepea Campinas-SP"
   },
   {
@@ -82,10 +82,10 @@
   },
   {
    "nome": "Boi gordo (SP)",
-   "preco": "R$ 394,20",
+   "preco": "R$ 393,55",
    "unidade": "/@",
-   "variacao": -0.03,
-   "data": "17/12",
+   "variacao": -0.16,
+   "data": "18/12",
    "fonte": "Cepea SP"
   },
   {
@@ -98,10 +98,10 @@
   },
   {
    "nome": "Diesel (SP)",
-   "preco": "R$ 7,18",
+   "preco": "R$ 7,12",
    "unidade": "/L",
-   "variacao": -0.55,
-   "data": "semana 06–12/12",
+   "variacao": -0.84,
+   "data": "semana 13–19/12",
    "fonte": "ANP S-10 média SP"
   },
   {
@@ -125,27 +125,51 @@
  "noticias": [
   {
    "tema": "Cana",
-   "titulo": "Déficit global de açúcar aumenta e etanol ganha força na entressafra",
-   "fonte": "NovaCana",
-   "url": "https://www.novacana.com/noticias/deficit-global-de-acucar-aumenta-e-etanol-ganha-forca-na-entressafra"
+   "titulo": "Cana: São Martinho encerra safra com moagem de 22,2 mi de t, abaixo do guidance",
+   "fonte": "SBA1",
+   "url": "https://sba1.com/noticias/noticia/86786/Cana-Sao-Martinho-encerra-safra-com-moagem-de-22-2-mi-de-t-abaixo-do-guidance"
   },
   {
    "tema": "Soja",
-   "titulo": "Avanço dos EUA faz Conab cortar previsão de exportação de soja para 2027",
+   "titulo": "Soja pode subir em Chicago, mas safra brasileira pesa",
    "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/noticias/avanco-dos-eua-faz-conab-cortar-previsao-de-exportacao-de-soja-para-2027_522521.html"
+   "url": "https://www.agrolink.com.br/noticias/soja-pode-subir-em-chicago--mas-safra-brasileira-pesa_522646.html"
   },
   {
    "tema": "Pecuária",
-   "titulo": "Boi China cai R$ 3 por arroba em São Paulo",
-   "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/noticias/boi-china-cai-r--3-por-arroba-em-sao-paulo_522559.html"
+   "titulo": "Boi gordo inicia semana do Natal abaixo dos R$ 400 e frigoríficos mantêm pressão sobre a arroba",
+   "fonte": "CompreRural",
+   "url": "https://www.comprerural.com/boi-gordo-inicia-semana-do-natal-abaixo-dos-r-400-e-frigorificos-mantem-pressao-sobre-a-arroba/"
   },
   {
    "tema": "Regional",
-   "titulo": "Aviso de tempestade (perigo potencial) — INMET, válido em 18/12/2026",
-   "fonte": "RadarAlerta/INMET",
-   "url": "https://radaralerta.com.br/clima/aviso-tempestade-perigo-potencial-am-ba-df-es-18-12-2026-56748/"
+   "titulo": "Produtores rurais de Rio Preto investem em inovações no campo",
+   "fonte": "Aciara/g1",
+   "url": "https://aciara.com.br/produtores-rurais-de-rio-preto-investem-em-inovacoes-no-campo/"
+  },
+  {
+   "tema": "Exportações",
+   "titulo": "Importações chinesas de soja do Brasil caíram em novembro em meio à fraca demanda",
+   "fonte": "Reuters",
+   "url": "https://www.reuters.com/pt/agricultura/HOTOYKHLC5OHJI3PAVVFTOZ4WA-2026-12-20/"
+  },
+  {
+   "tema": "Leite",
+   "titulo": "Captação de leite cai 0,4% no 3º trimestre e interrompe 14 trimestres seguidos de alta",
+   "fonte": "MilkPoint",
+   "url": "https://www.milkpoint.com.br/noticias-e-mercado/panorama-mercado/captacao-de-leite-cai-06-no-3-trimestre-e-interrompe-14-trimestres-seguidos-de-alta-243310/"
+  },
+  {
+   "tema": "Seringueira",
+   "titulo": "Preços mínimos para produtos extrativos que integram o Sociobio Mais são atualizados para a safra 2027",
+   "fonte": "Conab",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/precos-minimos-para-produtos-extrativos-que-integram-o-sociobio-mais-sao-atualizados-para-a-safra-2027"
+  },
+  {
+   "tema": "Mercado",
+   "titulo": "Milho inicia semana com altas de quase 2% em Chicago, de olho no etanol dos EUA e no clima brasileiro",
+   "fonte": "Notícias Agrícolas",
+   "url": "https://br.tradingview.com/news/noticiasagricolas:838339863bc81:0/"
   }
  ],
  "temas": [
