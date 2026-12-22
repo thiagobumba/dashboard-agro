@@ -1,57 +1,57 @@
 {
- "atualizado_em": "21/12/2026 às 12h",
+ "atualizado_em": "22/12/2026 às 12h",
  "clima": {
   "cidade": "Birigui/SP e região",
   "fonte": "weather.com",
   "dias": [
    {
-    "dia": "seg 21/12",
-    "icone": "⛅",
-    "min": 24,
-    "max": 34,
-    "chuva": "0%"
-   },
-   {
     "dia": "ter 22/12",
     "icone": "⛅",
     "min": 24,
-    "max": 36,
+    "max": 35,
     "chuva": "10%"
    },
    {
     "dia": "qua 23/12",
-    "icone": "🌤️",
+    "icone": "⛅",
     "min": 25,
     "max": 38,
-    "chuva": "20%"
+    "chuva": "10%"
    },
    {
     "dia": "qui 24/12",
-    "icone": "⛅",
-    "min": 25,
+    "icone": "🌤️",
+    "min": 26,
     "max": 39,
     "chuva": "20%"
    },
    {
     "dia": "sex 25/12",
-    "icone": "⛈️",
+    "icone": "🌤️",
     "min": 25,
-    "max": 38,
-    "chuva": "50%"
+    "max": 39,
+    "chuva": "20%"
    },
    {
     "dia": "sáb 26/12",
     "icone": "⛈️",
     "min": 24,
-    "max": 36,
-    "chuva": "60%"
+    "max": 38,
+    "chuva": "50%"
    },
    {
     "dia": "dom 27/12",
     "icone": "⛈️",
     "min": 24,
-    "max": 36,
-    "chuva": "50%"
+    "max": 37,
+    "chuva": "40%"
+   },
+   {
+    "dia": "seg 28/12",
+    "icone": "⛅",
+    "min": 24,
+    "max": 37,
+    "chuva": "20%"
    }
   ]
  },
@@ -125,51 +125,51 @@
  "noticias": [
   {
    "tema": "Cana",
-   "titulo": "Cana: São Martinho encerra safra com moagem de 22,2 mi de t, abaixo do guidance",
-   "fonte": "SBA1",
-   "url": "https://sba1.com/noticias/noticia/86786/Cana-Sao-Martinho-encerra-safra-com-moagem-de-22-2-mi-de-t-abaixo-do-guidance"
+   "titulo": "Organização Marítima Internacional (IMO) aprova fator de emissão para etanol de cana",
+   "fonte": "Campo e Negócios",
+   "url": "https://campoenegocios.com/organizacao-maritima-internacional-imo-aprova-fator-de-emissao-para-etanol-de-cana/"
   },
   {
    "tema": "Soja",
-   "titulo": "Soja pode subir em Chicago, mas safra brasileira pesa",
+   "titulo": "Semana de Natal pode ampliar oscilações na Bolsa de Chicago",
    "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/noticias/soja-pode-subir-em-chicago--mas-safra-brasileira-pesa_522646.html"
+   "url": "https://www.agrolink.com.br/noticias/semana-de-natal-pode-ampliar-oscilacoes-na-bolsa-de-chicago_522678.html"
   },
   {
    "tema": "Pecuária",
-   "titulo": "Boi gordo inicia semana do Natal abaixo dos R$ 400 e frigoríficos mantêm pressão sobre a arroba",
+   "titulo": "Boi gordo fecha a R$ 395 em São Paulo e mercado sinaliza resistência a novas quedas da arroba",
    "fonte": "CompreRural",
-   "url": "https://www.comprerural.com/boi-gordo-inicia-semana-do-natal-abaixo-dos-r-400-e-frigorificos-mantem-pressao-sobre-a-arroba/"
+   "url": "https://www.comprerural.com/boi-gordo-fecha-a-r-395-em-sao-paulo-e-mercado-sinaliza-resistencia-a-novas-quedas-da-arroba/"
   },
   {
    "tema": "Regional",
-   "titulo": "Produtores rurais de Rio Preto investem em inovações no campo",
-   "fonte": "Aciara/g1",
-   "url": "https://aciara.com.br/produtores-rurais-de-rio-preto-investem-em-inovacoes-no-campo/"
-  },
-  {
-   "tema": "Exportações",
-   "titulo": "Importações chinesas de soja do Brasil caíram em novembro em meio à fraca demanda",
-   "fonte": "Reuters",
-   "url": "https://www.reuters.com/pt/agricultura/HOTOYKHLC5OHJI3PAVVFTOZ4WA-2026-12-20/"
-  },
-  {
-   "tema": "Leite",
-   "titulo": "Captação de leite cai 0,4% no 3º trimestre e interrompe 14 trimestres seguidos de alta",
-   "fonte": "MilkPoint",
-   "url": "https://www.milkpoint.com.br/noticias-e-mercado/panorama-mercado/captacao-de-leite-cai-06-no-3-trimestre-e-interrompe-14-trimestres-seguidos-de-alta-243310/"
-  },
-  {
-   "tema": "Seringueira",
-   "titulo": "Preços mínimos para produtos extrativos que integram o Sociobio Mais são atualizados para a safra 2027",
-   "fonte": "Conab",
-   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/precos-minimos-para-produtos-extrativos-que-integram-o-sociobio-mais-sao-atualizados-para-a-safra-2027"
+   "titulo": "Araçatuba é selecionada pelo MDS para projeto de Sistemas Alimentares Circulares",
+   "fonte": "Prefeitura de Araçatuba",
+   "url": "https://email.aracatuba.sp.gov.br/noticias/araatuba-selecionada-pelo-mds-para-projeto-de-sistemas-alimentares-circulares"
   },
   {
    "tema": "Mercado",
-   "titulo": "Milho inicia semana com altas de quase 2% em Chicago, de olho no etanol dos EUA e no clima brasileiro",
-   "fonte": "Notícias Agrícolas",
-   "url": "https://br.tradingview.com/news/noticiasagricolas:838339863bc81:0/"
+   "titulo": "Oferta mundial pode pressionar preços da soja em 2027",
+   "fonte": "Agrolink",
+   "url": "https://www.agrolink.com.br/noticias/oferta-mundial-pode-pressionar-precos-da-soja-em-2027_522701.html"
+  },
+  {
+   "tema": "Leite",
+   "titulo": "Conseleite/SC divulga valor projetado para o leite pago em janeiro a 2,4355 R$/litro",
+   "fonte": "MilkPoint",
+   "url": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/conseleitesc-divulga-valor-projetado-para-o-leite-pago-em-janeiro-a-24355-rlitro-243384/"
+  },
+  {
+   "tema": "Seringueira",
+   "titulo": "Michelin anuncia compra de borracha natural 100% livre de desmatamento e amplia rastreabilidade global",
+   "fonte": "Portal do Agronegócio",
+   "url": "https://www.portaldoagronegocio.com.br/florestal/mercado-florestal/noticias/michelin-anuncia-compra-de-borracha-natural-100-livre-de-desmatamento-e-amplia-rastreabilidade-global"
+  },
+  {
+   "tema": "Governo e impostos",
+   "titulo": "ABRAFRIGO pede isonomia na Reforma Tributária",
+   "fonte": "Agrolink",
+   "url": "https://www.agrolink.com.br/noticias/abrafrigo-pede-isonomia-na-reforma-tributaria_522674.html"
   }
  ],
  "temas": [
