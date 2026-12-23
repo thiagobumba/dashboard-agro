@@ -1,0 +1,5 @@
+[build]
+  # So republica no Netlify quando muda algo alem do data.json.
+  # O data.json novo vem do GitHub Pages (fetch no index.html),
+  # entao as edicoes 8h/16h/20h nao gastam credito de deploy.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)data.json'"

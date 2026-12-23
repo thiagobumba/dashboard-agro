@@ -85,10 +85,11 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:8px 16px 32px
 <div class="temas" id="temas"></div>
 </section>
 </main>
-<footer>Agro-Fin Notícias · atualizado nas edições das 8h e 16h</footer>
+<footer>Agro-Fin Notícias · atualizado nas edições das 8h, 16h e 20h</footer>
 <script>
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-fetch("data.json?v="+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
+function carregar(u){return fetch(u+"?v="+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
+carregar("https://thiagobumba.github.io/dashboard-agro/data.json").catch(function(){return carregar("data.json")}).then(function(d){
 document.getElementById("atualizado").textContent="Última atualização: "+d.atualizado_em;
 if(d.cotacoes&&d.cotacoes.length){
 document.getElementById("cotacoes-titulo").textContent=d.cotacoes_titulo||"📊 Cotações Agro";
