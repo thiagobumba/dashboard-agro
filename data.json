@@ -1,21 +1,14 @@
 {
- "atualizado_em": "22/12/2026 às 12h",
+ "atualizado_em": "23/12/2026 às 12h",
  "clima": {
   "cidade": "Birigui/SP e região",
   "fonte": "weather.com",
   "dias": [
    {
-    "dia": "ter 22/12",
-    "icone": "⛅",
-    "min": 24,
-    "max": 35,
-    "chuva": "10%"
-   },
-   {
     "dia": "qua 23/12",
     "icone": "⛅",
     "min": 25,
-    "max": 38,
+    "max": 37,
     "chuva": "10%"
    },
    {
@@ -23,34 +16,41 @@
     "icone": "🌤️",
     "min": 26,
     "max": 39,
-    "chuva": "20%"
+    "chuva": "0%"
    },
    {
     "dia": "sex 25/12",
-    "icone": "🌤️",
+    "icone": "⛈️",
     "min": 25,
     "max": 39,
-    "chuva": "20%"
+    "chuva": "40%"
    },
    {
     "dia": "sáb 26/12",
     "icone": "⛈️",
     "min": 24,
-    "max": 38,
+    "max": 39,
     "chuva": "50%"
    },
    {
     "dia": "dom 27/12",
     "icone": "⛈️",
-    "min": 24,
+    "min": 23,
     "max": 37,
-    "chuva": "40%"
+    "chuva": "60%"
    },
    {
     "dia": "seg 28/12",
     "icone": "⛅",
     "min": 24,
-    "max": 37,
+    "max": 36,
+    "chuva": "40%"
+   },
+   {
+    "dia": "ter 29/12",
+    "icone": "⛅",
+    "min": 25,
+    "max": 38,
     "chuva": "20%"
    }
   ]
@@ -66,10 +66,10 @@
   },
   {
    "nome": "Milho (SP)",
-   "preco": "R$ 65,73",
+   "preco": "R$ 65,87",
    "unidade": "/saca",
-   "variacao": -0.3,
-   "data": "18/12",
+   "variacao": 0.14,
+   "data": "22/12",
    "fonte": "Cepea Campinas-SP"
   },
   {
@@ -82,10 +82,10 @@
   },
   {
    "nome": "Boi gordo (SP)",
-   "preco": "R$ 393,55",
+   "preco": "R$ 394,00",
    "unidade": "/@",
-   "variacao": -0.16,
-   "data": "18/12",
+   "variacao": -0.15,
+   "data": "22/12",
    "fonte": "Cepea SP"
   },
   {
@@ -125,51 +125,51 @@
  "noticias": [
   {
    "tema": "Cana",
-   "titulo": "Organização Marítima Internacional (IMO) aprova fator de emissão para etanol de cana",
-   "fonte": "Campo e Negócios",
-   "url": "https://campoenegocios.com/organizacao-maritima-internacional-imo-aprova-fator-de-emissao-para-etanol-de-cana/"
+   "titulo": "Moagem de cana cai 2,8% no Norte e Nordeste, mas safra 2026/27 deve crescer 6,4%",
+   "fonte": "ANP",
+   "url": "https://anp.com.br/moagem-de-cana-cai-28-no-norte-e-nordeste-mas-safra-2026-27-deve-crescer-64/"
   },
   {
    "tema": "Soja",
-   "titulo": "Semana de Natal pode ampliar oscilações na Bolsa de Chicago",
-   "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/noticias/semana-de-natal-pode-ampliar-oscilacoes-na-bolsa-de-chicago_522678.html"
+   "titulo": "Futuros da soja disparam acima de US$ 12,90 com tempo seco no Brasil",
+   "fonte": "BRZ News",
+   "url": "https://brznews.com/pt/article/agro-soybean-futures-rally-above-12-90-on-dry-weather-in-brazil"
   },
   {
    "tema": "Pecuária",
-   "titulo": "Boi gordo fecha a R$ 395 em São Paulo e mercado sinaliza resistência a novas quedas da arroba",
+   "titulo": "Boi gordo recua na semana do Natal, mas frigoríficos podem voltar a pagar mais pela arroba em janeiro",
    "fonte": "CompreRural",
-   "url": "https://www.comprerural.com/boi-gordo-fecha-a-r-395-em-sao-paulo-e-mercado-sinaliza-resistencia-a-novas-quedas-da-arroba/"
+   "url": "https://www.comprerural.com/boi-gordo-recua-na-semana-do-natal-mas-frigorificos-podem-voltar-a-pagar-mais-pela-arroba-em-janeiro/"
   },
   {
    "tema": "Regional",
-   "titulo": "Araçatuba é selecionada pelo MDS para projeto de Sistemas Alimentares Circulares",
+   "titulo": "Araçatuba adquire caminhão com cesto aéreo para reforçar serviços de manejo arbóreo",
    "fonte": "Prefeitura de Araçatuba",
-   "url": "https://email.aracatuba.sp.gov.br/noticias/araatuba-selecionada-pelo-mds-para-projeto-de-sistemas-alimentares-circulares"
+   "url": "https://aracatuba.sp.gov.br/noticias/araatuba-adquire-caminho-com-cesto-areo-para-reforar-servios-de-manejo-arbreo"
   },
   {
    "tema": "Mercado",
-   "titulo": "Oferta mundial pode pressionar preços da soja em 2027",
+   "titulo": "Estoques de etanol atingem menor nível em dez anos",
    "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/noticias/oferta-mundial-pode-pressionar-precos-da-soja-em-2027_522701.html"
+   "url": "https://www.agrolink.com.br/noticias/estoques-de-etanol-atingem-menor-nivel-em-dez-anos_522730.html"
   },
   {
    "tema": "Leite",
-   "titulo": "Conseleite/SC divulga valor projetado para o leite pago em janeiro a 2,4355 R$/litro",
+   "titulo": "Análise quinzenal: GDT cai pela 2ª vez, mas muçarela e spot seguram o ritmo no fim de 2026",
    "fonte": "MilkPoint",
-   "url": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/conseleitesc-divulga-valor-projetado-para-o-leite-pago-em-janeiro-a-24355-rlitro-243384/"
+   "url": "https://www.milkpoint.com.br/noticias-e-mercado/panorama-mercado/analise-quinzenal-gdt-cai-pela-2-vez-mas-mucarela-e-spot-seguram-o-ritmo-no-fim-de-2026-243398/"
   },
   {
    "tema": "Seringueira",
-   "titulo": "Michelin anuncia compra de borracha natural 100% livre de desmatamento e amplia rastreabilidade global",
-   "fonte": "Portal do Agronegócio",
-   "url": "https://www.portaldoagronegocio.com.br/florestal/mercado-florestal/noticias/michelin-anuncia-compra-de-borracha-natural-100-livre-de-desmatamento-e-amplia-rastreabilidade-global"
+   "titulo": "Uma vocação em risco",
+   "fonte": "Plant Project",
+   "url": "https://plantproject.com.br/uma-vocacao-em-risco/"
   },
   {
    "tema": "Governo e impostos",
-   "titulo": "ABRAFRIGO pede isonomia na Reforma Tributária",
-   "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/noticias/abrafrigo-pede-isonomia-na-reforma-tributaria_522674.html"
+   "titulo": "Alimentos pressionam em dezembro e IPCA-15 em 12 meses fecha 2026 em 5,08%",
+   "fonte": "Reuters",
+   "url": "https://www.reuters.com/pt/economia/WESWHQURJNIXZJPGGHI6SZPV2M-2026-12-23/"
   }
  ],
  "temas": [
