@@ -1,28 +1,21 @@
 {
- "atualizado_em": "23/12/2026 às 12h",
+ "atualizado_em": "24/12/2026 às 12h",
  "clima": {
   "cidade": "Birigui/SP e região",
   "fonte": "weather.com",
   "dias": [
    {
-    "dia": "qua 23/12",
+    "dia": "qui 24/12",
     "icone": "⛅",
     "min": 25,
-    "max": 37,
+    "max": 38,
     "chuva": "10%"
-   },
-   {
-    "dia": "qui 24/12",
-    "icone": "🌤️",
-    "min": 26,
-    "max": 39,
-    "chuva": "0%"
    },
    {
     "dia": "sex 25/12",
     "icone": "⛈️",
     "min": 25,
-    "max": 39,
+    "max": 38,
     "chuva": "40%"
    },
    {
@@ -30,7 +23,7 @@
     "icone": "⛈️",
     "min": 24,
     "max": 39,
-    "chuva": "50%"
+    "chuva": "70%"
    },
    {
     "dia": "dom 27/12",
@@ -44,14 +37,21 @@
     "icone": "⛅",
     "min": 24,
     "max": 36,
-    "chuva": "40%"
+    "chuva": "10%"
    },
    {
     "dia": "ter 29/12",
     "icone": "⛅",
-    "min": 25,
-    "max": 38,
+    "min": 26,
+    "max": 39,
     "chuva": "20%"
+   },
+   {
+    "dia": "qua 30/12",
+    "icone": "🌤️",
+    "min": 26,
+    "max": 40,
+    "chuva": "10%"
    }
   ]
  },
@@ -66,10 +66,10 @@
   },
   {
    "nome": "Milho (SP)",
-   "preco": "R$ 65,87",
+   "preco": "R$ 65,92",
    "unidade": "/saca",
-   "variacao": 0.14,
-   "data": "22/12",
+   "variacao": 0.08,
+   "data": "23/12",
    "fonte": "Cepea Campinas-SP"
   },
   {
@@ -82,10 +82,10 @@
   },
   {
    "nome": "Boi gordo (SP)",
-   "preco": "R$ 394,00",
+   "preco": "R$ 395,20",
    "unidade": "/@",
-   "variacao": -0.15,
-   "data": "22/12",
+   "variacao": 0.3,
+   "data": "23/12",
    "fonte": "Cepea SP"
   },
   {
@@ -125,51 +125,51 @@
  "noticias": [
   {
    "tema": "Cana",
-   "titulo": "Moagem de cana cai 2,8% no Norte e Nordeste, mas safra 2026/27 deve crescer 6,4%",
-   "fonte": "ANP",
-   "url": "https://anp.com.br/moagem-de-cana-cai-28-no-norte-e-nordeste-mas-safra-2026-27-deve-crescer-64/"
+   "titulo": "Chuvas prolongam moagem e ampliam risco de cana bisada no Centro-Sul",
+   "fonte": "Canaoeste",
+   "url": "https://canaoeste.com.br/noticias/chuvas-prolongam-moagem-e-ampliam-risco-de-cana-bisada-no-centro-sul/"
   },
   {
    "tema": "Soja",
-   "titulo": "Futuros da soja disparam acima de US$ 12,90 com tempo seco no Brasil",
-   "fonte": "BRZ News",
-   "url": "https://brznews.com/pt/article/agro-soybean-futures-rally-above-12-90-on-dry-weather-in-brazil"
+   "titulo": "Soja sobe com demanda por exportação e preocupações com clima no Brasil",
+   "fonte": "Reuters",
+   "url": "https://www.reuters.com/pt/agricultura/SPQYZ6SCYNOMTG5MM4FD42TKLQ-2026-12-23/"
   },
   {
    "tema": "Pecuária",
-   "titulo": "Boi gordo recua na semana do Natal, mas frigoríficos podem voltar a pagar mais pela arroba em janeiro",
-   "fonte": "CompreRural",
-   "url": "https://www.comprerural.com/boi-gordo-recua-na-semana-do-natal-mas-frigorificos-podem-voltar-a-pagar-mais-pela-arroba-em-janeiro/"
+   "titulo": "Confinamento no período das águas para mitigar risco",
+   "fonte": "Rede PRESS",
+   "url": "https://redepress.com.br/noticias/2026/12/pecuarista-utiliza-estrategia-que-mitiga-riscos-de-mercado-ao-iniciar-confinamento-no-periodo-das-aguas/"
   },
   {
    "tema": "Regional",
-   "titulo": "Araçatuba adquire caminhão com cesto aéreo para reforçar serviços de manejo arbóreo",
+   "titulo": "Araçatuba conquista duas novas CPLs no SP Produz, Turismo Gastronômico e Leite",
    "fonte": "Prefeitura de Araçatuba",
-   "url": "https://aracatuba.sp.gov.br/noticias/araatuba-adquire-caminho-com-cesto-areo-para-reforar-servios-de-manejo-arbreo"
+   "url": "https://aracatuba.sp.gov.br/turismo/noticias/araatuba-conquista-duas-novas-cadeias-produtivas-locais-e-amplia-liderana-regional-no-sp-produz"
   },
   {
-   "tema": "Mercado",
-   "titulo": "Estoques de etanol atingem menor nível em dez anos",
+   "tema": "Custos/regulação",
+   "titulo": "Conflito e genéricos pressionam o mercado de defensivos",
    "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/noticias/estoques-de-etanol-atingem-menor-nivel-em-dez-anos_522730.html"
+   "url": "https://www.agrolink.com.br/noticias/conflito-e-genericos-pressionam-o-mercado-de-defensivos_522784.html"
   },
   {
    "tema": "Leite",
-   "titulo": "Análise quinzenal: GDT cai pela 2ª vez, mas muçarela e spot seguram o ritmo no fim de 2026",
-   "fonte": "MilkPoint",
-   "url": "https://www.milkpoint.com.br/noticias-e-mercado/panorama-mercado/analise-quinzenal-gdt-cai-pela-2-vez-mas-mucarela-e-spot-seguram-o-ritmo-no-fim-de-2026-243398/"
+   "titulo": "Oferta elevada e custos em alta mantêm pressão sobre a pecuária leiteira",
+   "fonte": "Feed&Food",
+   "url": "https://feedfood.com.br/oferta-elevada-e-custos-em-alta-mantem-pressao-sobre-a-pecuaria-leiteira/"
   },
   {
    "tema": "Seringueira",
-   "titulo": "Uma vocação em risco",
-   "fonte": "Plant Project",
-   "url": "https://plantproject.com.br/uma-vocacao-em-risco/"
+   "titulo": "Borracha natural enfrenta desafios de comercialização e setor debate futuro da heveicultura em São Paulo",
+   "fonte": "Remade",
+   "url": "https://www.remade.com.br/noticias/21758/borracha-natural-enfrenta-desafios-de-comercializacao-e-setor-debate-futuro-da-heveicultura-em-sao-paulo"
   },
   {
-   "tema": "Governo e impostos",
-   "titulo": "Alimentos pressionam em dezembro e IPCA-15 em 12 meses fecha 2026 em 5,08%",
-   "fonte": "Reuters",
-   "url": "https://www.reuters.com/pt/economia/WESWHQURJNIXZJPGGHI6SZPV2M-2026-12-23/"
+   "tema": "Reforma tributária",
+   "titulo": "Produtor com receita de R$ 3,6 milhões precisa de um CNPJ por fazenda até dia 1º; menor tem prazo até 2028",
+   "fonte": "Campo em Pauta",
+   "url": "https://campoempauta.com.br/politica-agricola/produtor-com-receita-de-r-36-milhoes-precisa-de-um-cnpj-por-fazenda-ate-dia-1-menor-tem-prazo-ate-2028"
   }
  ],
  "temas": [
