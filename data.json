@@ -1,57 +1,57 @@
 {
- "atualizado_em": "24/12/2026 às 12h",
+ "atualizado_em": "25/12/2026 às 12h",
  "clima": {
   "cidade": "Birigui/SP e região",
   "fonte": "weather.com",
   "dias": [
    {
-    "dia": "qui 24/12",
-    "icone": "⛅",
+    "dia": "sex 25/12",
+    "icone": "🌤️",
     "min": 25,
-    "max": 38,
+    "max": 37,
     "chuva": "10%"
    },
    {
-    "dia": "sex 25/12",
-    "icone": "⛈️",
-    "min": 25,
-    "max": 38,
-    "chuva": "40%"
-   },
-   {
     "dia": "sáb 26/12",
-    "icone": "⛈️",
-    "min": 24,
+    "icone": "⛅",
+    "min": 25,
     "max": 39,
-    "chuva": "70%"
+    "chuva": "10%"
    },
    {
     "dia": "dom 27/12",
     "icone": "⛈️",
-    "min": 23,
-    "max": 37,
+    "min": 24,
+    "max": 38,
     "chuva": "60%"
    },
    {
     "dia": "seg 28/12",
     "icone": "⛅",
     "min": 24,
-    "max": 36,
+    "max": 37,
     "chuva": "10%"
    },
    {
     "dia": "ter 29/12",
-    "icone": "⛅",
-    "min": 26,
+    "icone": "🌤️",
+    "min": 25,
     "max": 39,
-    "chuva": "20%"
+    "chuva": "10%"
    },
    {
     "dia": "qua 30/12",
     "icone": "🌤️",
     "min": 26,
     "max": 40,
-    "chuva": "10%"
+    "chuva": "20%"
+   },
+   {
+    "dia": "qui 31/12",
+    "icone": "🌤️",
+    "min": 25,
+    "max": 40,
+    "chuva": "20%"
    }
   ]
  },
@@ -125,51 +125,51 @@
  "noticias": [
   {
    "tema": "Cana",
-   "titulo": "Chuvas prolongam moagem e ampliam risco de cana bisada no Centro-Sul",
-   "fonte": "Canaoeste",
-   "url": "https://canaoeste.com.br/noticias/chuvas-prolongam-moagem-e-ampliam-risco-de-cana-bisada-no-centro-sul/"
+   "titulo": "Brasil pode produzir 44,2 bilhões de litros de etanol e bater recorde na safra 2027/28",
+   "fonte": "NC News",
+   "url": "https://ncnews.com.br/2026/12/24/brasil-pode-produzir-442-bilhoes-de-litros-de-etanol-e-bater-recorde-na-safra-2027-28/"
   },
   {
    "tema": "Soja",
-   "titulo": "Soja sobe com demanda por exportação e preocupações com clima no Brasil",
+   "titulo": "Soja em Chicago cai 0,16% na véspera de Natal, rumo à terceira alta semanal",
    "fonte": "Reuters",
-   "url": "https://www.reuters.com/pt/agricultura/SPQYZ6SCYNOMTG5MM4FD42TKLQ-2026-12-23/"
+   "url": "https://www.reuters.com/es/economia/DKR4P3D47JL7RFC3EBARMOR2MQ-2026-12-24/"
   },
   {
    "tema": "Pecuária",
-   "titulo": "Confinamento no período das águas para mitigar risco",
-   "fonte": "Rede PRESS",
-   "url": "https://redepress.com.br/noticias/2026/12/pecuarista-utiliza-estrategia-que-mitiga-riscos-de-mercado-ao-iniciar-confinamento-no-periodo-das-aguas/"
+   "titulo": "Oferta restrita leva arroba do boi gordo a recorde histórico em 2026",
+   "fonte": "Caderno Agro",
+   "url": "https://cadernoagro.com/2026/12/24/oferta-restrita-de-animais-leva-arroba-do-boi-gordo-a-recorde-historico-em-2026/"
   },
   {
    "tema": "Regional",
-   "titulo": "Araçatuba conquista duas novas CPLs no SP Produz, Turismo Gastronômico e Leite",
-   "fonte": "Prefeitura de Araçatuba",
-   "url": "https://aracatuba.sp.gov.br/turismo/noticias/araatuba-conquista-duas-novas-cadeias-produtivas-locais-e-amplia-liderana-regional-no-sp-produz"
+   "titulo": "Comércio fechado no Natal em Araçatuba, Birigui e Penápolis; veja horários de 26/12",
+   "fonte": "Aciara",
+   "url": "https://aciara.com.br/lojas-do-comercio-de-aracatuba-funcionam-ate-as-18h-na-vespera-de-natal/"
   },
   {
-   "tema": "Custos/regulação",
-   "titulo": "Conflito e genéricos pressionam o mercado de defensivos",
-   "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/noticias/conflito-e-genericos-pressionam-o-mercado-de-defensivos_522784.html"
+   "tema": "Regulação/pecuária",
+   "titulo": "Governo adia em um ano o prazo para identificação individual de todo o rebanho bovino (PNIB)",
+   "fonte": "Fatos de Mato Grosso",
+   "url": "https://www.fatosdematogrosso.com.br/agro/governo-adia-em-um-ano-o-prazo-para-identificacao-individual-de-todo-o-rebanho-bovino/21463"
   },
   {
    "tema": "Leite",
-   "titulo": "Oferta elevada e custos em alta mantêm pressão sobre a pecuária leiteira",
-   "fonte": "Feed&Food",
-   "url": "https://feedfood.com.br/oferta-elevada-e-custos-em-alta-mantem-pressao-sobre-a-pecuaria-leiteira/"
+   "titulo": "Enchentes fazem agronegócio de MS perder 200 mil litros de leite e ameaçam próxima safra",
+   "fonte": "Diário Pantanal",
+   "url": "https://diariopantanal.com.br/noticia/enchentes-fazem-agronegocio-de-ms-perder-3-milhoes-de-tilapias-e-200-mil-litros-de-leite-e-ameacam-proxima-safra"
   },
   {
    "tema": "Seringueira",
-   "titulo": "Borracha natural enfrenta desafios de comercialização e setor debate futuro da heveicultura em São Paulo",
-   "fonte": "Remade",
-   "url": "https://www.remade.com.br/noticias/21758/borracha-natural-enfrenta-desafios-de-comercializacao-e-setor-debate-futuro-da-heveicultura-em-sao-paulo"
+   "titulo": "Capacitação em rastreabilidade (EUDR) para produtores de borracha segue até o fim de novembro",
+   "fonte": "Agência SP",
+   "url": "https://www.agenciasp.sp.gov.br/agro/circuito-capacitacoes-rastreabilidade-segue-ate-o-fim-de-novembro/"
   },
   {
-   "tema": "Reforma tributária",
-   "titulo": "Produtor com receita de R$ 3,6 milhões precisa de um CNPJ por fazenda até dia 1º; menor tem prazo até 2028",
-   "fonte": "Campo em Pauta",
-   "url": "https://campoempauta.com.br/politica-agricola/produtor-com-receita-de-r-36-milhoes-precisa-de-um-cnpj-por-fazenda-ate-dia-1-menor-tem-prazo-ate-2028"
+   "tema": "Crédito/jornada",
+   "titulo": "Colheita da soja em Mato Grosso começa sob seca, crédito caro e nova escala",
+   "fonte": "Tem no MT",
+   "url": "https://temnomt.com.br/2026/12/25/colheita-da-soja-em-mato-grosso-seca-credito/"
   }
  ],
  "temas": [
