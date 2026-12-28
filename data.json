@@ -1,35 +1,14 @@
 {
- "atualizado_em": "25/12/2026 às 12h",
+ "atualizado_em": "28/12/2026 às 12h",
  "clima": {
   "cidade": "Birigui/SP e região",
   "fonte": "weather.com",
   "dias": [
    {
-    "dia": "sex 25/12",
-    "icone": "🌤️",
-    "min": 25,
-    "max": 37,
-    "chuva": "10%"
-   },
-   {
-    "dia": "sáb 26/12",
-    "icone": "⛅",
-    "min": 25,
-    "max": 39,
-    "chuva": "10%"
-   },
-   {
-    "dia": "dom 27/12",
-    "icone": "⛈️",
-    "min": 24,
-    "max": 38,
-    "chuva": "60%"
-   },
-   {
     "dia": "seg 28/12",
     "icone": "⛅",
     "min": 24,
-    "max": 37,
+    "max": 36,
     "chuva": "10%"
    },
    {
@@ -42,16 +21,37 @@
    {
     "dia": "qua 30/12",
     "icone": "🌤️",
-    "min": 26,
+    "min": 25,
     "max": 40,
-    "chuva": "20%"
+    "chuva": "0%"
    },
    {
     "dia": "qui 31/12",
     "icone": "🌤️",
     "min": 25,
-    "max": 40,
+    "max": 39,
+    "chuva": "10%"
+   },
+   {
+    "dia": "sex 01/01",
+    "icone": "🌤️",
+    "min": 24,
+    "max": 39,
     "chuva": "20%"
+   },
+   {
+    "dia": "sáb 02/01",
+    "icone": "⛅",
+    "min": 24,
+    "max": 37,
+    "chuva": "40%"
+   },
+   {
+    "dia": "dom 03/01",
+    "icone": "⛈️",
+    "min": 23,
+    "max": 36,
+    "chuva": "50%"
    }
   ]
  },
@@ -60,7 +60,7 @@
    "nome": "Soja (SP)",
    "preco": "R$ 148,50",
    "unidade": "/saca",
-   "variacao": 0.34,
+   "variacao": 0,
    "data": "18/12",
    "fonte": "IEA-SP"
   },
@@ -68,7 +68,7 @@
    "nome": "Milho (SP)",
    "preco": "R$ 65,92",
    "unidade": "/saca",
-   "variacao": 0.08,
+   "variacao": 0.29,
    "data": "23/12",
    "fonte": "Cepea Campinas-SP"
   },
@@ -76,7 +76,7 @@
    "nome": "Cana ATR (SP)",
    "preco": "R$ 0,9790",
    "unidade": "/kg",
-   "variacao": null,
+   "variacao": 0,
    "data": "safra 2026/27",
    "fonte": "Consecana-SP"
   },
@@ -84,7 +84,7 @@
    "nome": "Boi gordo (SP)",
    "preco": "R$ 395,20",
    "unidade": "/@",
-   "variacao": 0.3,
+   "variacao": 0.42,
    "data": "23/12",
    "fonte": "Cepea SP"
   },
@@ -93,14 +93,14 @@
    "preco": "R$ 390,00",
    "unidade": "/@",
    "variacao": 0,
-   "data": "10/12",
+   "data": "23/12",
    "fonte": "Agrifatto SP"
   },
   {
    "nome": "Diesel (SP)",
    "preco": "R$ 7,12",
    "unidade": "/L",
-   "variacao": -0.84,
+   "variacao": 0,
    "data": "semana 13–19/12",
    "fonte": "ANP S-10 média SP"
   },
@@ -125,51 +125,45 @@
  "noticias": [
   {
    "tema": "Cana",
-   "titulo": "Brasil pode produzir 44,2 bilhões de litros de etanol e bater recorde na safra 2027/28",
-   "fonte": "NC News",
-   "url": "https://ncnews.com.br/2026/12/24/brasil-pode-produzir-442-bilhoes-de-litros-de-etanol-e-bater-recorde-na-safra-2027-28/"
+   "titulo": "Minas deve moer recorde de 86,45 milhões de toneladas na safra 2026/27, com etanol mineiro em alta de 21,7%",
+   "fonte": "Canaoeste",
+   "url": "https://canaoeste.com.br/noticias/minas-gerais-deve-alcancar-moagem-recorde-de-8645-milhoes-de-toneladas/"
   },
   {
    "tema": "Soja",
-   "titulo": "Soja em Chicago cai 0,16% na véspera de Natal, rumo à terceira alta semanal",
-   "fonte": "Reuters",
-   "url": "https://www.reuters.com/es/economia/DKR4P3D47JL7RFC3EBARMOR2MQ-2026-12-24/"
+   "titulo": "Calor de fim de ano leva soja em Chicago a US$ 12,98/bushel, maior nível desde outubro",
+   "fonte": "TV Sim Brasil",
+   "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/27/calor-brasil-preco-soja-dispara-bolsa-chicago"
   },
   {
    "tema": "Pecuária",
-   "titulo": "Oferta restrita leva arroba do boi gordo a recorde histórico em 2026",
+   "titulo": "Bezerro de reposição bate recorde em Mato Grosso do Sul e deve seguir em alta em 2027",
    "fonte": "Caderno Agro",
-   "url": "https://cadernoagro.com/2026/12/24/oferta-restrita-de-animais-leva-arroba-do-boi-gordo-a-recorde-historico-em-2026/"
+   "url": "https://cadernoagro.com/2026/12/27/bezerro-de-reposicao-bate-recorde-em-mato-grosso-do-sul-e-deve-seguir-em-alta-em-2027/"
   },
   {
    "tema": "Regional",
-   "titulo": "Comércio fechado no Natal em Araçatuba, Birigui e Penápolis; veja horários de 26/12",
+   "titulo": "Grupo Aval prevê gerar até mil empregos em Birigui a partir de 2027",
    "fonte": "Aciara",
-   "url": "https://aciara.com.br/lojas-do-comercio-de-aracatuba-funcionam-ate-as-18h-na-vespera-de-natal/"
-  },
-  {
-   "tema": "Regulação/pecuária",
-   "titulo": "Governo adia em um ano o prazo para identificação individual de todo o rebanho bovino (PNIB)",
-   "fonte": "Fatos de Mato Grosso",
-   "url": "https://www.fatosdematogrosso.com.br/agro/governo-adia-em-um-ano-o-prazo-para-identificacao-individual-de-todo-o-rebanho-bovino/21463"
+   "url": "https://aciara.com.br/grupo-aval-preve-gerar-ate-mil-empregos-em-birigui-partir-de-2027/"
   },
   {
    "tema": "Leite",
-   "titulo": "Enchentes fazem agronegócio de MS perder 200 mil litros de leite e ameaçam próxima safra",
-   "fonte": "Diário Pantanal",
-   "url": "https://diariopantanal.com.br/noticia/enchentes-fazem-agronegocio-de-ms-perder-3-milhoes-de-tilapias-e-200-mil-litros-de-leite-e-ameacam-proxima-safra"
+   "titulo": "Conseleite/PR projeta leite pago em janeiro de 2027 a R$ 2,3397/litro, queda de 1,38%",
+   "fonte": "MilkPoint",
+   "url": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/conseleitepr-projeta-leite-pago-em-janeiro-de-2027-a-23397-rlitro-243334/"
   },
   {
    "tema": "Seringueira",
-   "titulo": "Capacitação em rastreabilidade (EUDR) para produtores de borracha segue até o fim de novembro",
-   "fonte": "Agência SP",
-   "url": "https://www.agenciasp.sp.gov.br/agro/circuito-capacitacoes-rastreabilidade-segue-ate-o-fim-de-novembro/"
+   "titulo": "Plano Borracha+Verde deve sair em 45 dias do decreto, com metas de expansão e comissão nacional",
+   "fonte": "Além da Lavoura",
+   "url": "https://alemdalavoura.com.br/artigos/borracha-mais-verde-decreto-seringueira-extrativismo/"
   },
   {
-   "tema": "Crédito/jornada",
-   "titulo": "Colheita da soja em Mato Grosso começa sob seca, crédito caro e nova escala",
-   "fonte": "Tem no MT",
-   "url": "https://temnomt.com.br/2026/12/25/colheita-da-soja-em-mato-grosso-seca-credito/"
+   "tema": "Mercado",
+   "titulo": "Milho recua em Chicago e saca cai a R$ 60 em praças do Rio Grande do Sul",
+   "fonte": "Agrolink",
+   "url": "https://www.agrolink.com.br/noticias/milho-recua-em-chicago-e-saca-cai-a-r--60-em-pracas-do-rs_522812.html"
   }
  ],
  "temas": [
