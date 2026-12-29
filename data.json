@@ -1,169 +1,175 @@
 {
- "atualizado_em": "28/12/2026 às 12h",
+ "atualizado_em": "29/12/2026 às 12h",
  "clima": {
   "cidade": "Birigui/SP e região",
-  "fonte": "weather.com",
   "dias": [
    {
-    "dia": "seg 28/12",
-    "icone": "⛅",
-    "min": 24,
-    "max": 36,
-    "chuva": "10%"
-   },
-   {
+    "chuva": "20%",
     "dia": "ter 29/12",
     "icone": "🌤️",
-    "min": 25,
-    "max": 39,
-    "chuva": "10%"
+    "max": 38,
+    "min": 25
    },
    {
+    "chuva": "0%",
     "dia": "qua 30/12",
     "icone": "🌤️",
-    "min": 25,
-    "max": 40,
-    "chuva": "0%"
+    "max": 39,
+    "min": 25
    },
    {
+    "chuva": "10%",
     "dia": "qui 31/12",
     "icone": "🌤️",
-    "min": 25,
     "max": 39,
-    "chuva": "10%"
+    "min": 25
    },
    {
+    "chuva": "20%",
     "dia": "sex 01/01",
     "icone": "🌤️",
-    "min": 24,
     "max": 39,
-    "chuva": "20%"
+    "min": 24
    },
    {
+    "chuva": "50%",
     "dia": "sáb 02/01",
-    "icone": "⛅",
-    "min": 24,
+    "icone": "⛈️",
     "max": 37,
-    "chuva": "40%"
+    "min": 23
    },
    {
+    "chuva": "40%",
     "dia": "dom 03/01",
     "icone": "⛈️",
-    "min": 23,
-    "max": 36,
-    "chuva": "50%"
+    "max": 37,
+    "min": 23
+   },
+   {
+    "chuva": "70%",
+    "dia": "seg 04/01",
+    "icone": "⛈️",
+    "max": 35,
+    "min": 23
    }
-  ]
+  ],
+  "fonte": "weather.com"
  },
  "cotacoes": [
   {
+   "data": "18/12",
+   "fonte": "IEA-SP",
    "nome": "Soja (SP)",
    "preco": "R$ 148,50",
    "unidade": "/saca",
-   "variacao": 0,
-   "data": "18/12",
-   "fonte": "IEA-SP"
+   "variacao": 0
   },
   {
+   "data": "23/12",
+   "fonte": "Cepea Campinas-SP",
    "nome": "Milho (SP)",
    "preco": "R$ 65,92",
    "unidade": "/saca",
-   "variacao": 0.29,
-   "data": "23/12",
-   "fonte": "Cepea Campinas-SP"
+   "variacao": 0.29
   },
   {
+   "data": "safra 2026/27",
+   "fonte": "Consecana-SP",
    "nome": "Cana ATR (SP)",
    "preco": "R$ 0,9790",
    "unidade": "/kg",
-   "variacao": 0,
-   "data": "safra 2026/27",
-   "fonte": "Consecana-SP"
+   "variacao": 0
   },
   {
+   "data": "23/12",
+   "fonte": "Cepea SP",
    "nome": "Boi gordo (SP)",
    "preco": "R$ 395,20",
    "unidade": "/@",
-   "variacao": 0.42,
-   "data": "23/12",
-   "fonte": "Cepea SP"
+   "variacao": 0.42
   },
   {
+   "data": "23/12",
+   "fonte": "Agrifatto SP",
    "nome": "Novilha gorda (SP)",
    "preco": "R$ 390,00",
    "unidade": "/@",
-   "variacao": 0,
-   "data": "23/12",
-   "fonte": "Agrifatto SP"
+   "variacao": 0
   },
   {
+   "data": "semana 13–19/12",
+   "fonte": "ANP S-10 média SP",
    "nome": "Diesel (SP)",
    "preco": "R$ 7,12",
    "unidade": "/L",
-   "variacao": 0,
-   "data": "semana 13–19/12",
-   "fonte": "ANP S-10 média SP"
+   "variacao": 0
   },
   {
+   "data": "1ª quinzena dez/26",
+   "fonte": "MilkPoint Mercado",
    "nome": "Leite spot (SP)",
    "preco": "R$ 2,611",
    "unidade": "/L",
-   "variacao": -1.21,
-   "data": "1ª quinzena dez/26",
-   "fonte": "MilkPoint Mercado"
+   "variacao": -1.21
   },
   {
+   "data": "set/26",
+   "fonte": "IEA-SP/CNA",
    "nome": "Borracha natural (SP)",
    "preco": "R$ 18,00",
    "unidade": "/kg",
-   "variacao": 9.96,
-   "data": "set/26",
-   "fonte": "IEA-SP/CNA"
+   "variacao": 9.96
   }
  ],
  "cotacoes_titulo": "📊 Cotações Agro · base SP",
  "noticias": [
   {
+   "fonte": "Fecombustíveis/Argus",
    "tema": "Cana",
-   "titulo": "Minas deve moer recorde de 86,45 milhões de toneladas na safra 2026/27, com etanol mineiro em alta de 21,7%",
-   "fonte": "Canaoeste",
-   "url": "https://canaoeste.com.br/noticias/minas-gerais-deve-alcancar-moagem-recorde-de-8645-milhoes-de-toneladas/"
+   "titulo": "Brasil deve produzir recorde de 44,2 bi L de etanol na safra 2027/28 (+9%), com moagem de cana no Centro-Sul de 650 mi t",
+   "url": "https://www.fecombustiveis.org.br/noticia/brasil-deve-ter-producao-recorde-de-etanol-na-safra-2027-28/266764"
   },
   {
+   "fonte": "Notícias Agrícolas via TradingView",
    "tema": "Soja",
-   "titulo": "Calor de fim de ano leva soja em Chicago a US$ 12,98/bushel, maior nível desde outubro",
-   "fonte": "TV Sim Brasil",
-   "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/27/calor-brasil-preco-soja-dispara-bolsa-chicago"
+   "titulo": "Soja fecha a segunda (28) em queda em Chicago, com tensão EUA–China e pressão do farelo",
+   "url": "https://br.tradingview.com/news/noticiasagricolas:664ffb95cbc81:0/"
   },
   {
+   "fonte": "Folha Agrícola/Canal Rural",
    "tema": "Pecuária",
-   "titulo": "Bezerro de reposição bate recorde em Mato Grosso do Sul e deve seguir em alta em 2027",
-   "fonte": "Caderno Agro",
-   "url": "https://cadernoagro.com/2026/12/27/bezerro-de-reposicao-bate-recorde-em-mato-grosso-do-sul-e-deve-seguir-em-alta-em-2027/"
+   "titulo": "Boi gordo volta a R$ 405/@ a prazo em praças de SP; média paulista de R$ 397,25/@",
+   "url": "https://folhaagricola.com.br/2026/12/29/arroba-do-boi-gordo-inicia-a-semana-em-movimento-de-alta-veja-cotacoes/"
   },
   {
+   "fonte": "Radar Noroeste",
    "tema": "Regional",
-   "titulo": "Grupo Aval prevê gerar até mil empregos em Birigui a partir de 2027",
-   "fonte": "Aciara",
-   "url": "https://aciara.com.br/grupo-aval-preve-gerar-ate-mil-empregos-em-birigui-partir-de-2027/"
+   "titulo": "Balcão de Empregos de Araçatuba com 1.234 vagas na conferência de 28/12",
+   "url": "https://radarnoroeste.com/vagas-de-emprego/"
   },
   {
+   "fonte": "AgFeed/Banco Central",
+   "tema": "Crédito rural",
+   "titulo": "Inadimplência de pessoa física com recursos direcionados bate recorde e chega a 10% em novembro",
+   "url": "https://agfeed.com.br/financas/inadimplencia-do-credito-rural-de-pessoa-fisica-atinge-dois-digitos-e-supera-recorde-da-serie-do-bc/"
+  },
+  {
+   "fonte": "Embrapa Trigo",
    "tema": "Leite",
-   "titulo": "Conseleite/PR projeta leite pago em janeiro de 2027 a R$ 2,3397/litro, queda de 1,38%",
-   "fonte": "MilkPoint",
-   "url": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/conseleitepr-projeta-leite-pago-em-janeiro-de-2027-a-23397-rlitro-243334/"
+   "titulo": "Forragem de trigo BRS Tarumaxi eleva produção de 24 para 34 litros/vaca/dia em Ijuí (RS)",
+   "url": "https://www.embrapa.br/web/trigo/busca-de-noticias/-/noticia/151087251/forragem-de-trigo-pode-reduzir-custos-de-producao-no-leite?utm_source=chatgpt.com"
   },
   {
+   "fonte": "Brazil Stock Guide/ANIP",
    "tema": "Seringueira",
-   "titulo": "Plano Borracha+Verde deve sair em 45 dias do decreto, com metas de expansão e comissão nacional",
-   "fonte": "Além da Lavoura",
-   "url": "https://alemdalavoura.com.br/artigos/borracha-mais-verde-decreto-seringueira-extrativismo/"
+   "titulo": "Pneus importados dominam 71% da reposição de passeio/carga; vendas nacionais caem 10,4% jan–out",
+   "url": "https://brazilstockguide.com/br/industria-e-infraestrutura/pneus-importados-dominam-mercado-reposicao-brasil/"
   },
   {
+   "fonte": "Folha Agrícola/Notícias Agrícolas",
    "tema": "Mercado",
-   "titulo": "Milho recua em Chicago e saca cai a R$ 60 em praças do Rio Grande do Sul",
-   "fonte": "Agrolink",
-   "url": "https://www.agrolink.com.br/noticias/milho-recua-em-chicago-e-saca-cai-a-r--60-em-pracas-do-rs_522812.html"
+   "titulo": "Milho fecha a segunda (28) em queda de 1,71% a 1,98% em Chicago com tensão EUA–China",
+   "url": "https://folhaagricola.com.br/2026/12/29/milho-fecha-com-baixas-de-quase-2-em-chicago-diante-de-temores-sobre-comercio-agricola-dos-eua/"
   }
  ],
  "temas": [
