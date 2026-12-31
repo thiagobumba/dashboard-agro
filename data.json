@@ -1,17 +1,10 @@
 {
- "atualizado_em": "30/12/2026 às 12h",
+ "atualizado_em": "31/12/2026 às 12h",
  "clima": {
   "cidade": "Birigui/SP e região",
   "dias": [
    {
-    "chuva": "0%",
-    "dia": "qua 30/12",
-    "icone": "🌤️",
-    "max": 38,
-    "min": 24
-   },
-   {
-    "chuva": "10%",
+    "chuva": "20%",
     "dia": "qui 31/12",
     "icone": "🌤️",
     "max": 38,
@@ -21,33 +14,40 @@
     "chuva": "20%",
     "dia": "sex 01/01",
     "icone": "🌤️",
-    "max": 38,
-    "min": 24
-   },
-   {
-    "chuva": "50%",
-    "dia": "sáb 02/01",
-    "icone": "⛈️",
-    "max": 36,
+    "max": 37,
     "min": 23
    },
    {
-    "chuva": "50%",
-    "dia": "dom 03/01",
+    "chuva": "60%",
+    "dia": "sáb 02/01",
     "icone": "⛈️",
     "max": 35,
     "min": 22
    },
    {
-    "chuva": "80%",
+    "chuva": "50%",
+    "dia": "dom 03/01",
+    "icone": "⛈️",
+    "max": 36,
+    "min": 23
+   },
+   {
+    "chuva": "60%",
     "dia": "seg 04/01",
     "icone": "⛈️",
     "max": 35,
     "min": 23
    },
    {
-    "chuva": "70%",
+    "chuva": "80%",
     "dia": "ter 05/01",
+    "icone": "⛈️",
+    "max": 32,
+    "min": 23
+   },
+   {
+    "chuva": "70%",
+    "dia": "qua 06/01",
     "icone": "⛈️",
     "max": 33,
     "min": 23
@@ -124,52 +124,52 @@
  "cotacoes_titulo": "📊 Cotações Agro · base SP",
  "noticias": [
   {
-   "fonte": "Reuters/Ministério da Agricultura",
+   "fonte": "Uagro/NovaBio",
    "tema": "Cana",
-   "titulo": "Produção de açúcar no Centro-Sul mais que dobrou na 1ª quinzena de dezembro (+104,1%, a 521,7 mil t); moagem +63% e etanol +12,5%",
-   "url": "https://www.reuters.com/pt/agricultura/KXTWZDMNU5LFHLBRB3OPLKWMLA-2026-12-29/"
+   "titulo": "Moagem de cana no Norte-Nordeste chega a 31,6 mi t até 30/11, 53,1% do previsto, com mix alcooleiro de 58,7%",
+   "url": "http://uagro.com.br/agricultura/moagem-na-safra-de-cana-2026-2027-no-norte-nordeste-supera-metade-do-previsto"
   },
   {
-   "fonte": "AgroTV News/Itaú BBA",
+   "fonte": "Agronews",
    "tema": "Soja",
-   "titulo": "Calor e seca no centro do País e no Matopiba reduzem potencial produtivo da soja, com temperaturas 5–7°C acima do normal",
-   "url": "https://agrotvnews.com.br/empresas-empresas/calor-e-seca-afetam-potencial-produtivo-da-soja/"
+   "titulo": "Chicago fecha 2026 com soja a US$ 12,59/bu (março) vs US$ 10,50 em janeiro, mas custos altos e prêmio negativo seguram a margem",
+   "url": "https://www.agronews.tv.br/soja-sobe-de-us-1050-a-us-1259-em-2026-brent-a-us-8527"
   },
   {
-   "fonte": "Farmnews/Cepea",
+   "fonte": "Panorama MT/Cepea",
    "tema": "Pecuária",
-   "titulo": "Arroba do bezerro (Cepea/MS) em recorde nominal em dezembro, 3º ano seguido de alta no mês; custo de reposição elevado em 2027",
-   "url": "https://www.farmnews.com.br/mercado/preco-da-arroba-do-bezerro-em-dezembro-de-2010-e-a-parcial-de-2026/"
+   "titulo": "Arroba Cepea a R$ 397,35/@ (29/12) e carne no atacado a R$ 27,98/kg (+3,25% no mês); oferta menor pode sustentar 2027",
+   "url": "https://panoramamt.com.br/noticias/boi-gordo-se-aproxima-de-r-400-por-arroba-carne-bovina-bate-r-27-98-kg-e-oferta-menor-pode-sustentar-precos-em-2027-924ab2"
   },
   {
-   "fonte": "g1 via Canal Ricos",
+   "fonte": "PMESP",
    "tema": "Regional",
-   "titulo": "Onda de calor coloca Rio Preto e Araçatuba em alerta vermelho do Inmet, até 42°C no noroeste paulista até 1º/01",
-   "url": "https://www.canalricos.com.br/news/viewAuto/onda-de-calor-coloca-noroeste-de-sp-em-alerta-vermelho-saiba-por-que-regiao-e-uma-das-mais-quentes-do-estado"
+   "titulo": "Saidinha: PM recapturou 271 sentenciados em SP até 30/12, 27 na região de Rio Preto e 9 na de Araçatuba",
+   "url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-recaptura-271-sentenciados-durante-a-saida-temporaria-de-fim-de-ano-em-sp/"
   },
   {
-   "fonte": "Times Brasil/CNBC",
-   "tema": "Regulação/exportações",
-   "titulo": "EUDR passa a valer hoje (30/12) para médias e grandes empresas; cerca de US$ 18 bilhões/ano em exportações brasileiras em jogo",
-   "url": "https://timesbrasil.com.br/empresas-e-negocios/agro/nova-lei-antidesmatamento-da-ue-passa-a-valer-nesta-quarta-30-e-afeta-mercado-de-us-18-bilhoes-do-agro-brasileiro/"
+   "fonte": "Agrolink/Veeries",
+   "tema": "Crédito/insumos",
+   "titulo": "Barter triplica e já paga cerca de 30% dos insumos; adubo à vista cai para menos de 30% e atrasos no custeio perto de 20%",
+   "url": "https://www.agrolink.com.br/noticias/barter-triplica-e-ja-paga-cerca-de-30--dos-insumos_522895.html"
   },
   {
-   "fonte": "Página Rural",
+   "fonte": "Minuto Rural/Cepea-Esalq",
    "tema": "Leite",
-   "titulo": "Conseleite/RS projeta R$ 2,2815/L em dezembro (+0,89%); novembro consolidado R$ 2,2854/L (-2,09% vs outubro)",
-   "url": "https://www.paginarural.com.br/noticia/342500/darlan-palharini-assume-a-coordenacao-do-conseleite-em-2027"
+   "titulo": "Preço do leite ao produtor cai pelo 3º mês seguido e fecha novembro a R$ 2,4915/L na Média Brasil (-5,34% vs outubro)",
+   "url": "https://www.minutorural.com.br/noticia/22747/preco-do-leite-ao-produtor-cai-pelo-terceiro-mes-seguido-e-fecha-novembro-a-r-2-49"
   },
   {
-   "fonte": "ANIP via Prensa Mercosur",
+   "fonte": "Conab",
    "tema": "Seringueira",
-   "titulo": "Governo rejeita antidumping sobre pneus agrícolas da Índia (Secex Circular 120); indústria nacional em 24% da reposição agrícola jan–out/2026",
-   "url": "https://prensamercosur.org/2026/12/03/india-cobranca-antidumping-sobre-pneus-agricolas-da-india-e-rejeitada-pelo-governo/"
+   "titulo": "Borracha natural entra no bônus do PGPAF de dezembro no Paraná (desconto de 17,86% no Pronaf) e sai da lista em Minas Gerais",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/milho-passa-a-integrar-relacao-de-produtos-com-acesso-ao-bonus-do-pgpaf-no-mes-de-dezembro"
   },
   {
    "fonte": "Agrolink/TF Agroeconômica",
    "tema": "Mercado",
-   "titulo": "Soja recua com realização de lucros e trigo e milho sobem leve em Chicago nesta quarta (30), sem direção única no fechamento do ano",
-   "url": "https://www.agrolink.com.br/noticias/soja-cai-e-trigo-sobe--o-que-move-os-graos-no-fim-do-ano_522862.html"
+   "titulo": "Soja avança 11 pontos em Chicago no último pregão de 2026, com óleo, petróleo e expectativa de novas compras chinesas",
+   "url": "https://www.agrolink.com.br/noticias/soja-sobe-no-ultimo-pregao-do-ano-com-china-no-radar_522899.html"
   }
  ],
  "temas": [
