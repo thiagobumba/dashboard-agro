@@ -1,34 +1,27 @@
 {
- "atualizado_em": "31/12/2026 às 12h",
+ "atualizado_em": "01/01/2027 às 12h",
  "clima": {
   "cidade": "Birigui/SP e região",
   "dias": [
    {
     "chuva": "20%",
-    "dia": "qui 31/12",
-    "icone": "🌤️",
-    "max": 38,
-    "min": 25
-   },
-   {
-    "chuva": "20%",
     "dia": "sex 01/01",
     "icone": "🌤️",
-    "max": 37,
+    "max": 36,
     "min": 23
    },
    {
     "chuva": "60%",
     "dia": "sáb 02/01",
     "icone": "⛈️",
-    "max": 35,
+    "max": 32,
     "min": 22
    },
    {
-    "chuva": "50%",
+    "chuva": "70%",
     "dia": "dom 03/01",
     "icone": "⛈️",
-    "max": 36,
+    "max": 35,
     "min": 23
    },
    {
@@ -43,13 +36,20 @@
     "dia": "ter 05/01",
     "icone": "⛈️",
     "max": 32,
-    "min": 23
+    "min": 22
    },
    {
     "chuva": "70%",
     "dia": "qua 06/01",
     "icone": "⛈️",
     "max": 33,
+    "min": 23
+   },
+   {
+    "chuva": "70%",
+    "dia": "qui 07/01",
+    "icone": "⛈️",
+    "max": 34,
     "min": 23
    }
   ],
@@ -124,52 +124,52 @@
  "cotacoes_titulo": "📊 Cotações Agro · base SP",
  "noticias": [
   {
-   "fonte": "Uagro/NovaBio",
+   "fonte": "Canaoeste/KPMG",
    "tema": "Cana",
-   "titulo": "Moagem de cana no Norte-Nordeste chega a 31,6 mi t até 30/11, 53,1% do previsto, com mix alcooleiro de 58,7%",
-   "url": "http://uagro.com.br/agricultura/moagem-na-safra-de-cana-2026-2027-no-norte-nordeste-supera-metade-do-previsto"
+   "titulo": "Dívida das usinas de cana a 53,5% da estrutura de capital; preços menores de açúcar/etanol em 2027/28 podem apertar margens, etanol de milho a 11,9 bi de litros",
+   "url": "https://canaoeste.com.br/noticias/divida-e-precos-do-etanol-desafiam-o-retorno-das-usinas/"
   },
   {
-   "fonte": "Agronews",
+   "fonte": "AgroBasis",
    "tema": "Soja",
-   "titulo": "Chicago fecha 2026 com soja a US$ 12,59/bu (março) vs US$ 10,50 em janeiro, mas custos altos e prêmio negativo seguram a margem",
-   "url": "https://www.agronews.tv.br/soja-sobe-de-us-1050-a-us-1259-em-2026-brent-a-us-8527"
+   "titulo": "Retrospectiva 2026: Paranaguá de R$ 126 a R$ 175, entra em 2027 a R$ 160,70 (+14%); colheita apontando ~R$ 156 com prêmio de março negativo",
+   "url": "https://agrobasis.com.br/analises/retrospectiva-agro-2026-perspectivas-2027/"
   },
   {
-   "fonte": "Panorama MT/Cepea",
+   "fonte": "Acontece no País/Imea",
    "tema": "Pecuária",
-   "titulo": "Arroba Cepea a R$ 397,35/@ (29/12) e carne no atacado a R$ 27,98/kg (+3,25% no mês); oferta menor pode sustentar 2027",
-   "url": "https://panoramamt.com.br/noticias/boi-gordo-se-aproxima-de-r-400-por-arroba-carne-bovina-bate-r-27-98-kg-e-oferta-menor-pode-sustentar-precos-em-2027-924ab2"
+   "titulo": "MT recorde médio 2026: boi gordo R$ 336,05/@ (+10,25%) e bezerro desmama +20,55%; retenção de matrizes segue em 2027 sustentando a arroba",
+   "url": "https://anp.com.br/mato-grosso-deve-iniciar-2027-com-retencao-de-matrizes-e-arroba-do-boi-sustentada/"
   },
   {
-   "fonte": "PMESP",
+   "fonte": "Aciara/g1",
    "tema": "Regional",
-   "titulo": "Saidinha: PM recapturou 271 sentenciados em SP até 30/12, 27 na região de Rio Preto e 9 na de Araçatuba",
-   "url": "https://portaldenoticias.policiamilitar.sp.gov.br/policia-militar-recaptura-271-sentenciados-durante-a-saida-temporaria-de-fim-de-ano-em-sp/"
+   "titulo": "Feriado de Ano Novo muda serviços em Rio Preto e Araçatuba nesta sexta (1º): urgência/plantões sem interrupção, rotativo sem cobrança até sábado (2)",
+   "url": "https://aciara.com.br/feriado-de-ano-novo-altera-funcionamento-de-servicos-em-rio-preto-aracatuba/"
   },
   {
-   "fonte": "Agrolink/Veeries",
-   "tema": "Crédito/insumos",
-   "titulo": "Barter triplica e já paga cerca de 30% dos insumos; adubo à vista cai para menos de 30% e atrasos no custeio perto de 20%",
-   "url": "https://www.agrolink.com.br/noticias/barter-triplica-e-ja-paga-cerca-de-30--dos-insumos_522895.html"
+   "fonte": "Times Brasil/CNBC",
+   "tema": "Trabalhista",
+   "titulo": "Salário mínimo sobe para R$ 1.743 (+7,5%) a partir de hoje (01/01); com a jornada de 42h, hora do piso a R$ 8,30 e custo de mão de obra no campo",
+   "url": "https://timesbrasil.com.br/brasil/salario-minimo-sobe-para-r-1-743-em-2027-veja-o-que-muda-nos-beneficios/"
   },
   {
-   "fonte": "Minuto Rural/Cepea-Esalq",
+   "fonte": "CompreRural/Cepea",
    "tema": "Leite",
-   "titulo": "Preço do leite ao produtor cai pelo 3º mês seguido e fecha novembro a R$ 2,4915/L na Média Brasil (-5,34% vs outubro)",
-   "url": "https://www.minutorural.com.br/noticia/22747/preco-do-leite-ao-produtor-cai-pelo-terceiro-mes-seguido-e-fecha-novembro-a-r-2-49"
+   "titulo": "Cepea projeta produção nacional de leite crescendo só cerca de 1% em 2027; recuperação do preço ao produtor depende de renda, emprego e crédito",
+   "url": "https://www.comprerural.com/producao-de-leite-deve-crescer-menos-recuperacao-do-preco-depende-da-demanda/"
   },
   {
-   "fonte": "Conab",
+   "fonte": "PlasInsight",
    "tema": "Seringueira",
-   "titulo": "Borracha natural entra no bônus do PGPAF de dezembro no Paraná (desconto de 17,86% no Pronaf) e sai da lista em Minas Gerais",
-   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/milho-passa-a-integrar-relacao-de-produtos-com-acesso-ao-bonus-do-pgpaf-no-mes-de-dezembro"
+   "titulo": "Borracha natural sobe no mercado internacional em dezembro: futuros a 262,10 centavos de dólar/kg em 11/12 (+5,69% no mês), com chuva na Tailândia travando a sangria",
+   "url": "https://plasinsight.com/article/8171/EN"
   },
   {
-   "fonte": "Agrolink/TF Agroeconômica",
+   "fonte": "Agrolink/Cepea",
    "tema": "Mercado",
-   "titulo": "Soja avança 11 pontos em Chicago no último pregão de 2026, com óleo, petróleo e expectativa de novas compras chinesas",
-   "url": "https://www.agrolink.com.br/noticias/soja-sobe-no-ultimo-pregao-do-ano-com-china-no-radar_522899.html"
+   "titulo": "Moagem do Centro-Sul em 2027/28 pode bater recorde, entre 655 e 662,1 milhões de t, aliviando o déficit mundial de açúcar; etanol acima de 40 bilhões de litros (+7%)",
+   "url": "https://www.agrolink.com.br/noticias/acucar--maior-producao-brasileira-pode-reduzir-o-deficit-mundial-em-2027_522882.html"
   }
  ],
  "temas": [
